@@ -1,0 +1,831 @@
+occupation_code,occupation_title,median_hourly,reference_period,geography,source_url,hourly_p10,hourly_p25,hourly_p75,hourly_p90,employment
+11-1011,Chief Executives,102.88,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,36.39,62.28,171.25,244.10,204350
+11-1021,General and Operations Managers,50.85,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.08,34.77,80.42,121.82,3503020
+11-2011,Advertising and Promotions Managers,64.26,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,30.43,43.93,96.66,137.62,21470
+11-2021,Marketing Managers,80.19,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,43.39,59.15,104.04,141.16,395240
+11-2022,Sales Managers,71.28,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,35.18,48.25,99.68,139.68,637080
+11-2032,Public Relations Managers,70.63,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,39.62,51.24,98.33,137.01,74850
+11-2033,Fundraising Managers,60.32,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,36.12,46.14,81.73,106.90,38810
+11-3012,Administrative Services Managers,54.87,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.26,41.57,75.69,99.86,263960
+11-3013,Facilities Managers,51.28,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,31.00,39.43,66.76,84.67,156180
+11-3021,Computer and Information Systems Managers,84.20,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,51.71,66.38,106.12,143.03,670570
+11-3031,Financial Managers,80.08,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,45.34,60.33,105.76,155.42,841710
+11-3051,Industrial Production Managers,60.61,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,37.50,47.19,77.83,98.81,246250
+11-3061,Purchasing Managers,71.19,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,44.47,55.55,87.63,107.35,84320
+11-3071,"Transportation, Storage, and Distribution Managers",51.55,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,31.31,39.64,70.56,93.70,221180
+11-3111,Compensation and Benefits Managers,71.75,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,42.86,54.41,96.45,123.35,22940
+11-3121,Human Resources Managers,71.77,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,42.40,53.42,95.81,128.76,220660
+11-3131,Training and Development Managers,63.94,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,38.24,48.97,85.04,112.31,48050
+11-9013,"Farmers, Ranchers, and Other Agricultural Managers",43.22,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.12,31.87,57.14,76.93,6500
+11-9021,Construction Managers,55.28,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,33.50,42.57,72.91,91.08,380360
+11-9031,"Education and Childcare Administrators, Preschool and Daycare",28.51,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.55,22.62,36.30,47.23,73660
+11-9032,"Education Administrators, Kindergarten through Secondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,328330
+11-9033,"Education Administrators, Postsecondary",50.29,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,31.04,38.88,69.41,103.66,180470
+11-9039,"Education Administrators, All Other",45.77,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.96,33.16,60.86,77.41,55130
+11-9041,Architectural and Engineering Managers,82.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,58.08,67.00,102.16,126.33,220260
+11-9051,Food Service Managers,33.36,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.09,27.34,41.73,51.75,238430
+11-9071,Gambling Managers,44.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.90,34.89,59.13,79.01,5030
+11-9072,"Entertainment and Recreation Managers, Except Gambling",38.23,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.25,29.36,50.37,66.88,37980
+11-9081,Lodging Managers,33.29,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.27,23.81,45.21,61.96,42620
+11-9111,Medical and Health Services Managers,59.55,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,35.29,45.53,79.85,107.86,597080
+11-9121,Natural Sciences Managers,80.39,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,38.32,57.42,106.51,152.33,108690
+11-9131,Postmasters and Mail Superintendents,46.47,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,40.91,43.58,49.50,53.72,13810
+11-9141,"Property, Real Estate, and Community Association Managers",33.65,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.72,24.39,47.07,67.16,311180
+11-9151,Social and Community Service Managers,38.65,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,25.56,30.91,49.61,63.59,209330
+11-9161,Emergency Management Directors,44.87,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.06,32.65,60.81,80.02,13500
+11-9171,Funeral Home Managers,37.88,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.90,29.75,49.97,75.19,13910
+11-9179,"Personal Service Managers, All Other",33.54,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.59,26.03,45.41,57.07,10450
+11-9199,"Managers, All Other",68.22,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,35.72,49.46,89.57,114.55,622190
+13-1011,"Agents and Business Managers of Artists, Performers, and Athletes",39.85,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.08,30.61,70.40,136.81,12620
+13-1020,Buyers and Purchasing Agents,37.36,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.26,29.23,48.47,61.96,491430
+13-1031,"Claims Adjusters, Examiners, and Investigators",37.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.48,29.40,47.13,56.27,324230
+13-1032,"Insurance Appraisers, Auto Damage",37.61,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,28.06,31.28,44.17,48.84,11560
+13-1041,Compliance Officers,38.81,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.18,29.46,52.41,64.29,417070
+13-1051,Cost Estimators,37.86,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.33,29.40,48.97,62.90,224220
+13-1071,Human Resources Specialists,36.51,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.69,28.18,47.78,61.89,912430
+13-1074,Farm Labor Contractors,28.11,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.87,17.17,38.27,40.41,310
+13-1075,Labor Relations Specialists,45.87,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.27,34.58,59.34,75.09,64810
+13-1081,Logisticians,39.58,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.47,30.98,51.05,64.02,251040
+13-1082,Project Management Specialists,49.19,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,29.61,37.71,63.99,80.76,1066670
+13-1111,Management Analysts,48.97,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,29.15,37.48,64.12,82.52,898280
+13-1121,"Meeting, Convention, and Event Planners",29.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.71,22.58,37.88,48.90,142860
+13-1131,Fundraisers,34.88,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.42,27.63,44.32,55.68,111040
+13-1141,"Compensation, Benefits, and Job Analysis Specialists",37.60,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.79,29.28,48.27,61.98,112380
+13-1151,Training and Development Specialists,33.31,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.64,24.09,45.70,59.26,458300
+13-1161,Market Research Analysts and Marketing Specialists,37.87,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.86,28.05,52.07,74.75,899580
+13-1199,"Business Operations Specialists, All Other",39.93,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.02,30.12,54.81,72.12,1087090
+13-2011,Accountants and Auditors,40.23,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.93,32.22,52.80,69.27,1449500
+13-2020,Property Appraisers and Assessors,32.67,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.25,24.51,44.60,58.97,57070
+13-2031,Budget Analysts,44.06,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,29.93,36.21,54.91,65.70,47160
+13-2041,Credit Analysts,40.15,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,27.04,31.35,58.88,81.36,64390
+13-2051,Financial and Investment Analysts,49.40,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,30.64,38.12,64.11,86.95,361980
+13-2052,Personal Financial Advisors,50.51,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.13,34.83,84.99,171.65,266800
+13-2053,Insurance Underwriters,39.12,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.70,31.07,53.07,69.79,105420
+13-2054,Financial Risk Specialists,56.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,31.17,40.37,76.08,94.29,63850
+13-2061,Financial Examiners,45.27,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,27.04,33.97,62.31,83.75,67830
+13-2071,Credit Counselors,25.11,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.44,21.98,30.81,38.67,27770
+13-2072,Loan Officers,36.87,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.96,25.35,50.04,73.65,274330
+13-2081,"Tax Examiners and Collectors, and Revenue Agents",29.98,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.19,23.77,40.09,55.07,56610
+13-2082,Tax Preparers,26.40,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.23,18.71,36.68,47.72,76480
+13-2099,"Financial Specialists, All Other",38.99,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.30,29.47,53.08,72.83,132130
+15-1211,Computer Systems Analysts,50.89,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.37,39.84,64.48,80.63,519530
+15-1212,Information Security Analysts,62.11,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,36.10,47.03,78.61,96.08,190650
+15-1221,Computer and Information Research Scientists,67.45,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,39.52,49.79,90.72,110.88,37200
+15-1231,Computer Network Support Specialists,36.64,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.65,28.00,47.48,61.43,146190
+15-1232,Computer User Support Specialists,29.74,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.70,23.56,38.00,48.34,717190
+15-1241,Computer Network Architects,64.45,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,38.42,50.30,80.86,97.44,179740
+15-1242,Database Administrators,50.30,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,28.96,38.28,65.13,78.52,69990
+15-1243,Database Architects,67.07,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,41.46,52.58,81.39,98.08,67140
+15-1244,Network and Computer Systems Administrators,47.66,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,30.11,37.51,60.89,74.55,314340
+15-1251,Computer Programmers,48.26,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,27.74,36.47,62.83,77.15,92230
+15-1252,Software Developers,65.38,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,39.64,50.58,82.68,103.21,1687890
+15-1253,Software Quality Assurance Analysts and Testers,50.14,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,29.54,38.61,64.03,80.29,186740
+15-1254,Web Developers,44.54,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.12,30.88,60.69,78.03,70190
+15-1255,Web and Digital Interface Designers,50.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,25.84,35.24,76.36,96.90,113330
+15-1299,"Computer Occupations, All Other",56.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.89,38.16,75.72,90.61,435370
+15-2011,Actuaries,62.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,37.77,46.96,82.04,103.41,26670
+15-2021,Mathematicians,60.92,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,33.29,42.58,75.49,93.84,2030
+15-2031,Operations Research Analysts,42.76,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,27.43,32.86,60.57,76.88,108510
+15-2041,Statisticians,50.79,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,30.77,39.53,68.03,83.68,29030
+15-2051,Data Scientists,57.80,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.33,41.18,76.39,95.74,262440
+15-2099,"Mathematical Science Occupations, All Other",39.18,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.07,29.21,51.53,74.32,3720
+17-1011,"Architects, Except Landscape and Naval",47.73,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,29.95,37.48,60.84,77.61,106770
+17-1012,Landscape Architects,38.40,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.33,30.85,50.04,62.59,19600
+17-1021,Cartographers and Photogrammetrists,39.13,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,25.84,31.57,49.02,61.03,14260
+17-1022,Surveyors,36.27,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.54,27.97,47.18,60.38,50830
+17-2011,Aerospace Engineers,64.89,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,41.68,51.02,81.58,98.98,67710
+17-2021,Agricultural Engineers,47.40,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.72,39.55,60.04,80.03,1480
+17-2031,Bioengineers and Biomedical Engineers,52.58,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,34.55,41.82,65.68,80.86,23480
+17-2041,Chemical Engineers,60.12,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,38.19,47.03,75.57,87.92,21070
+17-2051,Civil Engineers,48.48,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.81,38.43,62.34,78.47,367840
+17-2061,Computer Hardware Engineers,77.76,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,44.68,60.62,97.59,108.33,76660
+17-2071,Electrical Engineers,58.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,36.80,44.63,73.53,88.61,198750
+17-2072,"Electronics Engineers, Except Computer",62.60,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,39.35,48.88,80.61,99.50,96900
+17-2081,Environmental Engineers,51.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,33.65,40.18,64.63,77.99,38340
+17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",55.36,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.89,43.72,68.74,82.33,21450
+17-2112,Industrial Engineers,49.25,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,35.76,40.19,62.14,76.85,365740
+17-2121,Marine Engineers and Naval Architects,53.96,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,39.91,47.71,66.20,83.33,8250
+17-2131,Materials Engineers,54.26,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,34.76,42.35,68.61,84.48,22770
+17-2141,Mechanical Engineers,50.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,35.57,40.45,63.75,79.01,296810
+17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers",51.07,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.45,41.00,65.67,81.73,6080
+17-2161,Nuclear Engineers,64.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,44.69,52.26,78.67,94.37,15280
+17-2171,Petroleum Engineers,69.67,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,39.16,51.09,95.16,121.73,18060
+17-2199,"Engineers, All Other",59.10,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.12,43.73,76.01,91.32,154070
+17-3011,Architectural and Civil Drafters,31.80,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.24,26.76,38.88,47.94,103700
+17-3012,Electrical and Electronics Drafters,36.96,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.06,29.53,46.50,57.83,17920
+17-3013,Mechanical Drafters,34.40,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.25,27.93,41.41,51.24,39960
+17-3019,"Drafters, All Other",30.54,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.88,24.83,38.32,47.78,14470
+17-3021,Aerospace Engineering and Operations Technologists and Technicians,39.85,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,28.39,32.54,53.50,60.18,11280
+17-3022,Civil Engineering Technologists and Technicians,31.23,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.26,24.76,38.78,47.59,68520
+17-3023,Electrical and Electronic Engineering Technologists and Technicians,37.59,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.80,29.62,46.95,55.62,95130
+17-3024,Electro-Mechanical and Mechatronics Technologists and Technicians,35.53,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.00,28.74,42.57,52.83,15520
+17-3025,Environmental Engineering Technologists and Technicians,28.81,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.19,23.18,36.52,46.47,12190
+17-3026,Industrial Engineering Technologists and Technicians,31.79,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.74,26.81,38.59,47.67,75570
+17-3027,Mechanical Engineering Technologists and Technicians,35.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.27,28.61,42.36,50.99,36190
+17-3028,Calibration Technologists and Technicians,32.61,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.44,27.11,44.27,51.23,16540
+17-3029,"Engineering Technologists and Technicians, Except Drafters, All Other",37.67,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.61,29.03,47.75,56.89,59930
+17-3031,Surveying and Mapping Technicians,26.08,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.04,21.84,32.07,39.24,58010
+19-1011,Animal Scientists,33.14,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.32,23.93,49.67,79.81,3100
+19-1012,Food Scientists and Technologists,42.65,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,25.44,33.08,56.08,69.85,13060
+19-1013,Soil and Plant Scientists,37.91,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.41,29.65,49.88,66.40,15730
+19-1021,Biochemists and Biophysicists,61.26,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,35.71,45.67,78.59,96.69,33830
+19-1022,Microbiologists,42.30,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.28,32.26,58.82,72.12,18940
+19-1023,Zoologists and Wildlife Biologists,36.91,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.61,29.41,46.20,60.79,18120
+19-1029,"Biological Scientists, All Other",47.56,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,29.05,36.92,61.38,80.77,55850
+19-1031,Conservation Scientists,35.10,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.86,27.74,44.02,53.08,25950
+19-1032,Foresters,36.73,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.42,30.15,44.06,52.74,10430
+19-1041,Epidemiologists,41.93,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,29.46,34.18,54.15,66.73,12090
+19-1042,"Medical Scientists, Except Epidemiologists",49.72,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,31.15,38.39,67.01,85.47,172340
+19-1099,"Life Scientists, All Other",45.07,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,28.21,33.17,63.42,89.55,7460
+19-2011,Astronomers,61.94,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,37.50,48.04,79.81,93.84,2120
+19-2012,Physicists,82.81,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,39.48,53.71,107.10,131.79,20430
+19-2021,Atmospheric and Space Scientists,47.63,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,25.51,35.26,62.48,77.83,10000
+19-2031,Chemists,43.87,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,28.11,33.39,60.36,77.32,82770
+19-2032,Materials Scientists,56.63,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.13,43.26,72.38,94.85,8470
+19-2041,"Environmental Scientists and Specialists, Including Health",39.53,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,25.25,31.01,51.91,67.31,89250
+19-2042,"Geoscientists, Except Hydrologists and Geographers",49.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,28.52,36.11,67.01,96.26,23470
+19-2043,Hydrologists,46.44,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,30.78,37.12,59.06,73.62,5850
+19-2099,"Physical Scientists, All Other",58.93,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.21,41.64,77.83,93.84,22300
+19-3011,Economists,59.96,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.38,42.95,84.00,114.45,17790
+19-3022,Survey Researchers,33.40,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.87,24.65,47.96,62.91,8290
+19-3032,Industrial-Organizational Psychologists,93.24,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,37.99,51.59,106.86,118.86,790
+19-3033,Clinical and Counseling Psychologists,48.36,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.53,35.20,65.00,87.00,75990
+19-3034,School Psychologists,46.15,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,30.32,37.25,57.84,68.43,63940
+19-3039,"Psychologists, All Other",53.29,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.44,33.10,70.79,81.02,18820
+19-3041,Sociologists,50.98,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,31.33,39.57,66.07,82.96,2260
+19-3051,Urban and Regional Planners,42.94,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,28.85,34.63,52.90,64.66,44230
+19-3091,Anthropologists and Archeologists,34.02,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.58,28.56,43.11,51.95,8990
+19-3092,Geographers,49.06,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.10,38.60,58.59,65.70,1400
+19-3093,Historians,36.90,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.55,27.54,48.07,63.37,3450
+19-3094,Political Scientists,68.31,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,40.07,54.82,83.74,93.84,5540
+19-3099,"Social Scientists and Related Workers, All Other",48.61,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,31.79,38.87,62.48,77.07,37100
+19-4012,Agricultural Technicians,23.86,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.30,19.69,30.59,36.77,15130
+19-4013,Food Science Technicians,25.06,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.14,22.12,30.42,37.89,14600
+19-4021,Biological Technicians,27.65,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.39,23.14,34.39,40.84,69620
+19-4031,Chemical Technicians,29.03,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.07,23.33,36.49,44.25,57540
+19-4042,"Environmental Science and Protection Technicians, Including Health",26.49,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.35,22.03,33.61,45.27,34670
+19-4043,"Geological Technicians, Except Hydrologic Technicians",25.65,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.20,21.56,34.67,47.86,6980
+19-4044,Hydrologic Technicians,31.15,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.61,25.02,40.71,48.31,2840
+19-4051,Nuclear Technicians,53.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,35.17,47.65,59.61,64.23,6470
+19-4061,Social Science Research Assistants,29.81,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.31,23.38,37.38,49.07,30640
+19-4071,Forest and Conservation Technicians,26.23,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.39,22.77,32.98,40.21,30410
+19-4092,Forensic Science Technicians,34.65,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.20,27.81,45.44,56.37,19120
+19-4099,"Life, Physical, and Social Science Technicians, All Other",29.94,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.75,23.09,38.36,49.37,73910
+19-5011,Occupational Health and Safety Specialists,43.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.44,33.44,53.70,64.88,140610
+19-5012,Occupational Health and Safety Technicians,29.59,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.25,25.22,37.91,48.15,30590
+21-1012,"Educational, Guidance, and Career Counselors and Advisors",30.93,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.65,24.65,39.84,50.37,353310
+21-1013,Marriage and Family Therapists,32.18,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.47,24.07,45.12,59.49,66740
+21-1015,Rehabilitation Counselors,22.52,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.85,18.64,28.49,37.10,94740
+21-1018,"Substance Abuse, Behavioral Disorder, and Mental Health Counselors",28.53,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.72,22.65,36.80,46.92,491930
+21-1019,"Counselors, All Other",24.45,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.42,21.00,31.98,44.20,28580
+21-1021,"Child, Family, and School Social Workers",28.63,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.33,23.21,36.57,45.93,392550
+21-1022,Healthcare Social Workers,32.63,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.22,27.27,39.54,48.25,187630
+21-1023,Mental Health and Substance Abuse Social Workers,28.98,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.11,22.63,38.33,50.08,132810
+21-1029,"Social Workers, All Other",34.57,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.97,24.95,46.65,55.58,62930
+21-1091,Health Education Specialists,30.80,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.67,24.34,41.89,56.83,65690
+21-1092,Probation Officers and Correctional Treatment Specialists,31.86,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.52,26.08,40.76,51.82,89390
+21-1093,Social and Human Service Assistants,22.08,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.44,18.34,26.13,30.43,437860
+21-1094,Community Health Workers,24.93,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.66,21.94,30.07,37.11,61660
+21-1099,"Community and Social Service Specialists, All Other",27.28,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.94,22.08,33.61,40.49,107730
+21-2011,Clergy,29.24,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.20,23.20,36.85,47.54,57200
+21-2021,"Directors, Religious Activities and Education",25.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.67,21.16,35.45,47.26,22160
+21-2099,"Religious Workers, All Other",21.77,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.00,16.98,29.04,45.14,15760
+23-1011,Lawyers,76.76,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,37.67,49.51,106.43,169.04,754500
+23-1012,Judicial Law Clerks,31.21,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.20,25.42,38.67,54.40,13290
+23-1021,"Administrative Law Judges, Adjudicators, and Hearing Officers",56.67,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,29.38,39.01,76.77,99.75,16370
+23-1022,"Arbitrators, Mediators, and Conciliators",36.31,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.70,27.58,51.92,74.73,9210
+23-1023,"Judges, Magistrate Judges, and Magistrates",74.03,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.57,41.21,93.73,106.59,24030
+23-2011,Paralegals and Legal Assistants,30.24,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.51,24.20,38.50,48.80,392880
+23-2093,"Title Examiners, Abstractors, and Searchers",28.20,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.35,22.80,35.97,43.67,48580
+23-2099,"Legal Support Workers, All Other",34.67,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.06,26.41,52.58,86.52,46760
+25-1011,"Business Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,82150
+25-1021,"Computer Science Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,35480
+25-1022,"Mathematical Science Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,47670
+25-1031,"Architecture Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,7700
+25-1032,"Engineering Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,40270
+25-1041,"Agricultural Sciences Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,8920
+25-1042,"Biological Science Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,50190
+25-1043,"Forestry and Conservation Science Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,1520
+25-1051,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,9900
+25-1052,"Chemistry Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,19980
+25-1053,"Environmental Science Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,6690
+25-1054,"Physics Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,13090
+25-1061,"Anthropology and Archeology Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,5240
+25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,11300
+25-1063,"Economics Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,11560
+25-1064,"Geography Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,3330
+25-1065,"Political Science Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,16970
+25-1066,"Psychology Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,41530
+25-1067,"Sociology Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,11850
+25-1069,"Social Sciences Teachers, Postsecondary, All Other",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,16580
+25-1071,"Health Specialties Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,221270
+25-1072,"Nursing Instructors and Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,77960
+25-1081,"Education Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,60830
+25-1082,"Library Science Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,3630
+25-1111,"Criminal Justice and Law Enforcement Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,13150
+25-1112,"Law Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,20060
+25-1113,"Social Work Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,12610
+25-1121,"Art, Drama, and Music Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,93560
+25-1122,"Communications Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,29420
+25-1123,"English Language and Literature Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,57720
+25-1124,"Foreign Language and Literature Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,19830
+25-1125,"History Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,18790
+25-1126,"Philosophy and Religion Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,20460
+25-1192,"Family and Consumer Sciences Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,2770
+25-1193,"Recreation and Fitness Studies Teachers, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,12630
+25-1194,"Career/Technical Education Teachers, Postsecondary",30.68,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.17,24.19,39.60,52.22,114110
+25-1199,"Postsecondary Teachers, All Other",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,149840
+25-2011,"Preschool Teachers, Except Special Education",18.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.94,16.60,22.86,29.52,478780
+25-2012,"Kindergarten Teachers, Except Special Education",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,108870
+25-2021,"Elementary School Teachers, Except Special Education",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,1388390
+25-2022,"Middle School Teachers, Except Special and Career/Technical Education",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,620090
+25-2023,"Career/Technical Education Teachers, Middle School",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,16870
+25-2031,"Secondary School Teachers, Except Special and Career/Technical Education",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,1065210
+25-2032,"Career/Technical Education Teachers, Secondary School",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,111420
+25-2051,"Special Education Teachers, Preschool",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,29510
+25-2052,"Special Education Teachers, Kindergarten and Elementary School",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,260870
+25-2057,"Special Education Teachers, Middle School",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,95200
+25-2058,"Special Education Teachers, Secondary School",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,163930
+25-2059,"Special Education Teachers, All Other",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,33930
+25-3011,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",29.59,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.10,23.61,37.35,47.13,37310
+25-3021,Self-Enrichment Teachers,22.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.45,17.49,30.39,44.63,332110
+25-3031,"Substitute Teachers, Short-Term",20.03,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.73,16.43,26.39,31.63,524770
+25-3041,Tutors,20.84,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.15,16.83,26.38,36.53,175070
+25-3099,"Teachers and Instructors, All Other",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,113790
+25-4011,Archivists,31.03,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.22,24.37,39.92,53.15,7970
+25-4012,Curators,30.49,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.46,23.49,39.94,51.51,12150
+25-4013,Museum Technicians and Conservators,24.73,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.24,19.73,32.52,42.08,12310
+25-4022,Librarians and Media Collections Specialists,32.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.99,27.07,40.62,50.00,133790
+25-4031,Library Technicians,21.43,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.09,17.18,25.21,30.33,68690
+25-9021,Farm and Home Management Educators,28.95,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.10,22.59,35.16,40.89,8220
+25-9031,Instructional Coordinators,37.23,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.07,29.22,47.51,58.49,227760
+25-9044,"Teaching Assistants, Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,164090
+25-9045,"Teaching Assistants, Except Postsecondary",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,1420350
+25-9099,"Educational Instruction and Library Workers, All Other",24.47,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,12.11,17.33,35.54,47.47,118590
+27-1011,Art Directors,55.22,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,31.20,39.65,78.19,102.43,53070
+27-1012,Craft Artists,22.15,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,12.48,16.84,28.00,34.61,4580
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",26.68,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.21,18.06,40.00,69.33,11220
+27-1014,Special Effects Artists and Animators,49.06,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,28.17,36.29,66.89,85.15,19970
+27-1019,"Artists and Related Workers, All Other",34.25,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.59,20.20,55.36,65.70,6930
+27-1021,Commercial and Industrial Designers,40.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,25.70,31.95,52.43,67.20,33490
+27-1022,Fashion Designers,38.92,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.99,24.97,51.19,70.61,21450
+27-1023,Floral Designers,17.96,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.75,15.78,21.97,24.52,40590
+27-1024,Graphic Designers,30.27,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.00,23.58,39.34,50.44,197830
+27-1025,Interior Designers,32.31,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.91,24.92,41.22,54.87,71500
+27-1026,Merchandise Displayers and Window Trimmers,18.94,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.79,16.89,22.70,28.06,165220
+27-1027,Set and Exhibit Designers,36.17,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.07,25.40,50.01,65.10,10630
+27-1029,"Designers, All Other",31.23,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.69,24.53,46.09,62.07,9480
+27-2011,Actors,29.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.50,20.34,97.95,143.68,55000
+27-2012,Producers and Directors,43.44,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.01,30.13,64.81,95.45,143120
+27-2021,Athletes and Sports Competitors,,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,15070
+27-2022,Coaches and Scouts,,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,248950
+27-2023,"Umpires, Referees, and Other Sports Officials",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,15780
+27-2031,Dancers,24.80,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.88,17.23,38.36,52.30,8130
+27-2032,Choreographers,26.59,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.39,20.00,36.40,66.65,2860
+27-2041,Music Directors and Composers,35.44,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.17,25.53,50.04,79.69,12540
+27-2042,Musicians and Singers,47.80,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.35,27.57,75.33,132.56,36180
+27-2091,"Disc Jockeys, Except Radio",21.61,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.50,16.91,37.50,60.17,7920
+27-2099,"Entertainers and Performers, Sports and Related Workers, All Other",18.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.48,17.17,29.83,56.12,16550
+27-3011,Broadcast Announcers and Radio Disc Jockeys,22.76,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.55,17.00,36.29,66.56,21240
+27-3023,"News Analysts, Reporters, and Journalists",29.91,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.42,21.81,47.33,69.30,39250
+27-3031,Public Relations Specialists,35.94,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.21,27.05,48.25,64.98,283380
+27-3041,Editors,37.46,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.83,27.55,51.01,73.90,91690
+27-3042,Technical Writers,43.46,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,27.62,34.08,55.53,69.84,45500
+27-3043,Writers and Authors,36.98,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.31,28.00,49.01,67.25,47940
+27-3091,Interpreters and Translators,28.93,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.82,22.37,38.86,49.84,52060
+27-3092,Court Reporters and Simultaneous Captioners,34.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.26,25.85,48.45,62.77,12870
+27-3099,"Media and Communication Workers, All Other",35.39,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.81,23.94,49.91,64.55,19590
+27-4011,Audio and Video Technicians,27.93,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.26,22.30,37.29,48.39,70230
+27-4012,Broadcast Technicians,28.64,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.09,19.38,40.16,59.46,21110
+27-4014,Sound Engineering Technicians,35.16,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.06,23.99,48.21,66.04,13080
+27-4015,Lighting Technicians,32.72,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.34,25.37,45.98,62.87,8900
+27-4021,Photographers,21.47,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.82,17.33,30.16,44.14,51760
+27-4031,"Camera Operators, Television, Video, and Film",36.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.52,24.48,51.28,64.99,21550
+27-4032,Film and Video Editors,36.26,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.37,25.35,50.63,71.42,25610
+27-4099,"Media and Communication Equipment Workers, All Other",34.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.69,23.72,51.34,65.13,12450
+29-1011,Chiropractors,38.08,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.90,28.88,50.51,70.23,39630
+29-1021,"Dentists, General",82.19,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,41.47,60.44,107.71,153.67,124390
+29-1022,Oral and Maxillofacial Surgeons,169.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,41.47,98.37,206.11,299.35,4910
+29-1023,Orthodontists,139.01,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,48.01,70.47,164.57,200.00,6210
+29-1024,Prosthodontists,149.61,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,49.77,121.18,160.33,165.75,870
+29-1029,"Dentists, All Other Specialists",108.17,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,50.06,79.87,134.90,193.61,5230
+29-1031,Dietitians and Nutritionists,36.73,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.60,30.33,42.95,49.87,77570
+29-1041,Optometrists,65.66,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,35.99,52.59,79.39,97.20,42790
+29-1051,Pharmacists,67.75,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,47.73,62.20,77.81,83.77,321970
+29-1071,Physician Assistants,65.33,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,47.78,58.02,78.84,91.48,162150
+29-1081,Podiatrists,77.07,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,31.74,49.87,108.61,148.88,9680
+29-1122,Occupational Therapists,48.24,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,34.47,39.67,56.09,63.44,162450
+29-1123,Physical Therapists,49.40,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,37.09,41.42,58.25,64.97,267330
+29-1124,Radiation Therapists,50.63,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,38.73,44.26,60.74,75.34,17070
+29-1125,Recreational Therapists,29.79,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.71,24.16,38.43,48.28,14930
+29-1126,Respiratory Therapists,39.56,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,30.61,35.83,47.47,56.75,139790
+29-1127,Speech-Language Pathologists,47.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,30.24,37.37,55.08,64.50,183390
+29-1128,Exercise Physiologists,28.59,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.56,23.86,32.32,38.73,8560
+29-1129,"Therapists, All Other",37.47,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.37,28.29,50.85,73.33,22640
+29-1131,Veterinarians,62.55,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,35.54,48.78,79.87,103.70,83900
+29-1141,Registered Nurses,46.90,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,33.14,38.62,54.02,66.09,3379720
+29-1151,Nurse Anesthetists,113.75,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,74.64,99.39,141.51,163.22,51840
+29-1161,Nurse Midwives,64.44,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,45.01,56.01,75.67,90.54,7920
+29-1171,Nurse Practitioners,63.61,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,48.72,56.73,75.34,83.86,323040
+29-1181,Audiologists,46.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,31.06,38.14,53.51,64.00,13660
+29-1211,Anesthesiologists,188.22,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,48.78,99.52,235.83,267.85,38760
+29-1212,Cardiologists,238.47,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,51.53,131.87,293.30,342.37,17290
+29-1213,Dermatologists,158.04,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,49.43,67.30,217.52,278.15,11370
+29-1214,Emergency Medicine Physicians,161.32,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,49.81,88.86,201.39,238.42,32880
+29-1215,Family Medicine Physicians,117.39,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,36.94,78.09,160.71,206.03,107510
+29-1216,General Internal Medicine Physicians,123.35,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,35.37,59.84,180.22,228.57,67150
+29-1217,Neurologists,119.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,40.08,75.00,172.11,216.72,10590
+29-1218,Obstetricians and Gynecologists,140.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,45.52,86.45,177.59,210.24,21260
+29-1221,"Pediatricians, General",100.98,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,43.98,66.49,131.59,162.74,39390
+29-1222,"Physicians, Pathologists",150.19,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,44.49,89.57,179.22,216.33,11110
+29-1223,Psychiatrists,135.51,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,40.41,74.11,174.39,214.67,27980
+29-1224,Radiologists,202.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,42.79,104.23,243.27,285.78,26770
+29-1229,"Physicians, All Other",127.85,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,33.26,49.48,182.10,217.48,342720
+29-1241,"Ophthalmologists, Except Pediatric",144.27,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,48.16,83.49,202.66,235.44,8950
+29-1242,"Orthopedic Surgeons, Except Pediatric",172.38,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,40.46,86.83,255.15,316.97,14100
+29-1243,Pediatric Surgeons,268.76,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,103.56,161.72,280.38,349.35,1190
+29-1249,"Surgeons, All Other",199.04,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,38.62,64.83,245.87,315.06,25140
+29-1291,Acupuncturists,36.56,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.67,26.63,49.17,77.63,7830
+29-1292,Dental Hygienists,47.16,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,36.00,40.18,52.16,60.60,222740
+29-1299,"Healthcare Diagnosing or Treating Practitioners, All Other",55.39,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,31.35,40.28,77.63,93.84,28630
+29-2010,Clinical Laboratory Technologists and Technicians,30.26,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.71,22.91,39.16,48.55,332940
+29-2031,Cardiovascular Technologists and Technicians,35.73,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.75,23.02,47.17,58.34,62960
+29-2032,Diagnostic Medical Sonographers,46.44,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,32.60,38.67,51.41,62.20,90160
+29-2033,Nuclear Medicine Technologists,48.74,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,37.54,41.69,56.31,64.66,17080
+29-2034,Radiologic Technologists and Technicians,38.52,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.91,31.16,47.47,57.05,230490
+29-2035,Magnetic Resonance Imaging Technologists,45.91,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,33.12,38.96,51.12,61.38,43390
+29-2036,Medical Dosimetrists,70.90,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,53.69,63.50,80.31,89.16,3410
+29-2042,Emergency Medical Technicians,21.38,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.41,18.25,24.09,30.05,180510
+29-2043,Paramedics,29.13,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.27,23.88,35.32,40.80,100610
+29-2051,Dietetic Technicians,18.09,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.29,16.29,22.00,25.97,31560
+29-2052,Pharmacy Technicians,22.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.32,18.20,24.04,29.35,471680
+29-2053,Psychiatric Technicians,21.70,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.87,18.48,24.12,29.21,156960
+29-2055,Surgical Technologists,31.08,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.09,26.29,38.34,46.61,117460
+29-2056,Veterinary Technologists and Technicians,22.78,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.17,18.71,27.72,30.38,129140
+29-2057,Ophthalmic Medical Technicians,21.91,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.17,18.35,24.71,29.78,71010
+29-2061,Licensed Practical and Licensed Vocational Nurses,30.96,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.91,28.37,36.55,40.12,648410
+29-2072,Medical Records Specialists,24.59,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.79,20.91,31.17,39.01,194720
+29-2081,"Opticians, Dispensing",22.72,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.12,18.66,29.66,36.90,73530
+29-2091,Orthotists and Prosthetists,38.99,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.28,29.47,48.07,57.60,9390
+29-2092,Hearing Aid Specialists,31.33,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.46,23.27,38.47,45.20,11270
+29-2099,"Health Technologists and Technicians, All Other",24.18,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.36,21.24,30.93,40.99,182610
+29-9021,Health Information Technologists and Medical Registrars,32.70,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.15,23.53,45.98,56.45,38100
+29-9091,Athletic Trainers,,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,30500
+29-9092,Genetic Counselors,48.09,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,37.63,42.74,55.84,66.71,3740
+29-9093,Surgical Assistants,32.11,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.08,24.12,42.31,51.74,22270
+29-9099,"Healthcare Practitioners and Technical Workers, All Other",31.63,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.59,22.96,46.64,62.42,35010
+31-1120,Home Health and Personal Care Aides,17.21,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.00,15.35,18.98,21.65,4305810
+31-1131,Nursing Assistants,20.32,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.32,17.91,22.70,24.99,1448910
+31-1132,Orderlies,18.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.50,17.10,21.42,24.33,52440
+31-1133,Psychiatric Aides,21.59,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.43,18.15,24.01,29.06,35520
+31-2011,Occupational Therapy Assistants,34.76,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.76,29.67,38.06,43.16,51290
+31-2012,Occupational Therapy Aides,18.83,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.15,17.27,22.49,33.75,4310
+31-2021,Physical Therapist Assistants,32.88,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.96,28.76,37.83,43.04,112430
+31-2022,Physical Therapist Aides,16.94,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,12.19,14.62,18.66,22.97,48150
+31-9011,Massage Therapists,28.10,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.17,20.91,37.66,48.17,98790
+31-9091,Dental Assistants,23.11,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.85,21.32,27.93,29.93,387790
+31-9092,Medical Assistants,21.97,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.33,18.50,23.65,28.52,817870
+31-9093,Medical Equipment Preparers,22.93,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.50,19.13,28.16,33.63,77420
+31-9094,Medical Transcriptionists,19.43,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.58,16.42,23.08,26.90,41550
+31-9095,Pharmacy Aides,18.12,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.34,16.82,20.98,26.93,39530
+31-9096,Veterinary Assistants and Laboratory Animal Caretakers,18.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.48,17.15,21.98,23.63,126580
+31-9097,Phlebotomists,21.75,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.20,18.36,23.53,28.26,143540
+31-9099,"Healthcare Support Workers, All Other",23.28,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.71,18.98,28.71,34.36,109740
+33-1011,First-Line Supervisors of Correctional Officers,37.49,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,25.16,28.80,49.68,61.43,53380
+33-1012,First-Line Supervisors of Police and Detectives,50.98,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,30.46,39.35,63.76,79.38,154610
+33-1021,First-Line Supervisors of Firefighting and Prevention Workers,44.96,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,25.69,34.68,57.45,67.31,99140
+33-1091,First-Line Supervisors of Security Workers,26.90,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.93,21.65,34.59,44.35,81480
+33-1099,"First-Line Supervisors of Protective Service Workers, All Other",36.73,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.77,25.19,44.66,49.72,20690
+33-2011,Firefighters,28.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.79,21.39,37.14,48.58,345990
+33-2021,Fire Inspectors and Investigators,36.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.37,28.22,45.73,57.09,13800
+33-2022,Forest Fire Inspectors and Prevention Specialists,27.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.03,21.04,39.18,50.70,2780
+33-3011,Bailiffs,27.21,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.45,21.02,35.88,46.53,17310
+33-3012,Correctional Officers and Jailers,28.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.56,23.38,36.47,44.82,380500
+33-3021,Detectives and Criminal Investigators,45.09,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.63,33.33,57.94,77.18,114430
+33-3031,Fish and Game Wardens,35.60,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.51,29.53,42.84,48.55,5770
+33-3041,Parking Enforcement Workers,22.47,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.89,19.17,29.08,36.22,9050
+33-3051,Police and Sheriff's Patrol Officers,36.64,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.84,28.50,46.93,55.35,670520
+33-3052,Transit and Railroad Police,43.38,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,27.73,33.17,57.35,60.53,4390
+33-9011,Animal Control Workers,21.95,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.91,18.15,27.44,32.72,12070
+33-9021,Private Detectives and Investigators,24.62,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.66,19.57,35.57,46.94,35580
+33-9031,Gambling Surveillance Officers and Gambling Investigators,20.85,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.74,17.44,23.66,29.79,9520
+33-9032,Security Guards,18.28,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.52,16.93,22.21,28.29,1283470
+33-9091,Crossing Guards and Flaggers,18.32,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.83,16.55,22.86,29.66,94360
+33-9092,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",16.14,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,12.40,13.89,18.04,21.14,157550
+33-9093,Transportation Security Screeners,32.10,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.49,27.43,35.01,37.67,50290
+33-9094,School Bus Monitors,16.88,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.52,15.27,18.15,20.79,78420
+33-9099,"Protective Service Workers, All Other",20.45,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.61,17.03,26.40,35.86,81500
+35-1011,Chefs and Head Cooks,30.03,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.22,23.29,37.86,47.39,200040
+35-1012,First-Line Supervisors of Food Preparation and Serving Workers,21.19,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.40,17.30,26.24,31.52,1223240
+35-2011,"Cooks, Fast Food",14.85,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,10.86,13.11,17.92,20.63,641070
+35-2012,"Cooks, Institution and Cafeteria",18.01,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.69,15.60,21.54,23.88,441050
+35-2013,"Cooks, Private Household",23.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.35,19.54,26.66,43.81,1100
+35-2014,"Cooks, Restaurant",17.98,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.80,16.35,21.45,23.03,1409890
+35-2015,"Cooks, Short Order",17.25,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,11.27,14.71,20.41,22.34,138650
+35-2019,"Cooks, All Other",18.12,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.00,15.46,21.00,24.59,19350
+35-2021,Food Preparation Workers,16.98,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,12.41,14.40,18.53,21.80,893600
+35-3011,Bartenders,16.51,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,9.67,13.17,22.87,35.47,756390
+35-3023,Fast Food and Counter Workers,15.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,10.98,13.32,17.34,20.51,3854050
+35-3031,Waiters and Waitresses,16.94,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,8.70,13.34,22.65,31.12,2270910
+35-3041,"Food Servers, Nonrestaurant",17.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.48,14.99,18.51,22.17,293900
+35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,16.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,10.24,13.62,17.91,22.39,542750
+35-9021,Dishwashers,16.73,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,12.59,14.27,18.00,20.61,477450
+35-9031,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",15.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,10.74,13.25,17.43,21.15,432690
+35-9099,"Food Preparation and Serving Related Workers, All Other",17.23,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,12.25,15.00,19.17,22.86,84630
+37-1011,First-Line Supervisors of Housekeeping and Janitorial Workers,23.61,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.08,19.28,30.10,36.75,178760
+37-1012,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",28.09,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.50,22.79,34.90,41.18,130760
+37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",17.71,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.77,15.50,21.18,24.17,2209760
+37-2012,Maids and Housekeeping Cleaners,17.07,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.29,14.59,19.03,23.35,860670
+37-2019,"Building Cleaning Workers, All Other",21.17,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.56,18.00,24.24,30.78,17210
+37-2021,Pest Control Workers,21.75,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.67,18.00,23.85,29.75,102620
+37-3011,Landscaping and Groundskeeping Workers,18.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.98,17.40,22.52,27.28,952640
+37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",22.28,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.10,18.83,24.63,29.53,27050
+37-3013,Tree Trimmers and Pruners,24.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.24,21.56,30.72,38.61,55160
+37-3019,"Grounds Maintenance Workers, All Other",22.53,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.21,18.04,27.80,35.97,13630
+39-1013,First-Line Supervisors of Gambling Services Workers,30.68,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.90,24.68,36.43,40.75,26010
+39-1014,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",23.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.71,18.94,29.96,38.01,103190
+39-1022,First-Line Supervisors of Personal Service Workers,23.36,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.35,18.78,29.37,36.22,114110
+39-2011,Animal Trainers,19.22,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.23,16.22,25.76,36.29,18770
+39-2021,Animal Caretakers,17.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.10,14.34,19.26,24.07,266910
+39-3011,Gambling Dealers,16.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,11.56,12.41,23.65,37.06,83910
+39-3012,Gambling and Sports Book Writers and Runners,16.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,10.62,13.54,21.56,23.21,8950
+39-3019,"Gambling Service Workers, All Other",17.46,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,11.14,13.65,22.28,31.48,14140
+39-3021,Motion Picture Projectionists,18.40,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,11.25,14.44,37.37,42.46,1480
+39-3031,"Ushers, Lobby Attendants, and Ticket Takers",15.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,11.33,13.61,17.76,20.42,121770
+39-3091,Amusement and Recreation Attendants,15.46,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,10.75,13.30,17.59,20.43,397830
+39-3092,Costume Attendants,24.23,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.46,18.56,37.34,52.66,6510
+39-3093,"Locker Room, Coatroom, and Dressing Room Attendants",17.45,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,12.79,15.00,21.10,26.09,15560
+39-3099,"Entertainment Attendants and Related Workers, All Other",15.69,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,11.21,12.88,18.63,23.29,7060
+39-4011,Embalmers,28.26,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.42,23.08,31.80,37.29,3890
+39-4012,Crematory Operators,20.98,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.00,17.80,24.22,30.03,2970
+39-4021,Funeral Attendants,17.16,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.50,14.61,20.61,23.30,31090
+39-4031,"Morticians, Undertakers, and Funeral Arrangers",26.45,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.03,20.40,34.62,42.61,25100
+39-5011,Barbers,18.37,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.75,15.18,28.35,36.76,15000
+39-5012,"Hairdressers, Hairstylists, and Cosmetologists",17.21,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.00,14.48,23.48,34.23,305710
+39-5091,"Makeup Artists, Theatrical and Performance",46.71,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,11.23,16.60,68.86,80.51,2340
+39-5092,Manicurists and Pedicurists,17.19,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.90,16.35,20.03,24.10,152770
+39-5093,Shampooers,15.67,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,11.11,13.72,17.09,18.39,8070
+39-5094,Skincare Specialists,21.79,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.22,17.33,28.70,39.45,72890
+39-6011,Baggage Porters and Bellhops,17.83,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.00,15.00,21.22,24.81,28510
+39-6012,Concierges,18.73,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.20,17.15,22.76,27.68,49240
+39-7010,Tour and Travel Guides,18.33,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.71,15.82,22.93,29.29,53500
+39-9011,Childcare Workers,16.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,11.66,14.12,18.55,22.12,518910
+39-9031,Exercise Trainers and Group Fitness Instructors,22.67,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.85,16.96,29.68,39.95,322930
+39-9032,Recreation Workers,17.58,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.27,15.28,20.90,24.24,331490
+39-9041,Residential Advisors,20.31,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.36,17.07,24.00,29.36,84760
+39-9099,"Personal Care and Service Workers, All Other",20.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.21,16.44,20.53,23.51,60420
+41-1011,First-Line Supervisors of Retail Sales Workers,23.33,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.92,18.55,29.87,37.06,1121800
+41-1012,First-Line Supervisors of Non-Retail Sales Workers,42.08,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.19,30.74,58.68,78.88,214390
+41-2011,Cashiers,15.81,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,11.79,13.81,17.47,19.43,3089410
+41-2012,Gambling Change Persons and Booth Cashiers,17.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,11.76,14.25,19.96,29.01,21530
+41-2021,Counter and Rental Clerks,19.86,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.33,17.13,24.13,31.43,400810
+41-2022,Parts Salespersons,18.57,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.58,15.92,23.97,30.24,270070
+41-2031,Retail Salespersons,17.03,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.08,14.38,18.59,23.02,3897860
+41-3011,Advertising Sales Agents,31.16,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.94,22.61,48.07,70.20,91700
+41-3021,Insurance Sales Agents,29.94,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.95,22.53,46.61,66.41,479100
+41-3031,"Securities, Commodities, and Financial Services Sales Agents",37.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.10,27.18,62.48,102.35,489570
+41-3041,Travel Agents,24.11,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.64,20.17,30.32,36.86,55110
+41-3091,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",33.65,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.26,22.92,48.31,71.56,1256010
+41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",50.44,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,25.29,36.07,76.04,96.37,284800
+41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",34.65,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.79,24.27,47.90,66.13,1238190
+41-9011,Demonstrators and Product Promoters,18.91,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.00,16.90,25.79,30.70,64520
+41-9012,Models,23.30,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.44,17.17,47.75,63.21,3780
+41-9021,Real Estate Brokers,35.20,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.84,22.35,49.69,68.89,46100
+41-9022,Real Estate Sales Agents,25.40,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.85,19.25,39.43,59.42,193370
+41-9031,Sales Engineers,60.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,35.52,44.66,77.52,93.88,51790
+41-9041,Telemarketers,17.04,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.00,14.25,19.34,24.21,58430
+41-9091,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",19.89,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.39,17.54,22.78,24.74,2760
+41-9099,"Sales and Related Workers, All Other",23.21,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.29,17.72,33.97,47.07,93180
+43-1011,First-Line Supervisors of Office and Administrative Support Workers,33.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.93,26.90,40.91,50.34,1436680
+43-2011,"Switchboard Operators, Including Answering Service",18.57,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.42,16.74,22.37,28.59,34280
+43-2021,Telephone Operators,20.07,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.15,17.75,24.76,30.27,3430
+43-2099,"Communications Equipment Operators, All Other",26.29,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.70,22.34,37.73,45.50,1200
+43-3011,Bill and Account Collectors,22.61,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.54,18.76,27.28,31.53,158830
+43-3021,Billing and Posting Clerks,23.32,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.93,20.60,28.02,32.55,404060
+43-3031,"Bookkeeping, Accounting, and Auditing Clerks",24.36,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.31,20.92,29.55,35.84,1373680
+43-3041,Gambling Cage Workers,18.07,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.99,16.59,21.48,23.76,14430
+43-3051,Payroll and Timekeeping Clerks,28.01,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.99,23.07,33.46,39.11,153140
+43-3061,Procurement Clerks,24.32,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.29,20.88,28.89,32.99,55810
+43-3071,Tellers,20.69,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.52,17.81,22.39,23.88,329480
+43-3099,"Financial Clerks, All Other",25.88,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.41,22.84,29.96,36.68,36260
+43-4011,Brokerage Clerks,31.61,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.16,28.18,38.36,49.04,35940
+43-4021,Correspondence Clerks,22.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.01,18.56,26.97,31.02,4290
+43-4031,"Court, Municipal, and License Clerks",23.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.45,19.62,29.25,35.49,179750
+43-4041,"Credit Authorizers, Checkers, and Clerks",24.08,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.55,19.48,29.26,34.95,12030
+43-4051,Customer Service Representatives,21.53,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.27,17.72,24.89,30.57,2595750
+43-4061,"Eligibility Interviewers, Government Programs",26.06,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.70,22.07,30.58,35.91,154800
+43-4071,File Clerks,20.96,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.00,17.51,24.89,30.53,73440
+43-4081,"Hotel, Motel, and Resort Desk Clerks",16.86,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.04,14.33,18.32,21.86,261420
+43-4111,"Interviewers, Except Eligibility and Loan",22.08,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.30,18.43,25.53,30.20,148060
+43-4121,"Library Assistants, Clerical",17.74,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.33,15.30,21.93,26.59,85520
+43-4131,Loan Interviewers and Clerks,24.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.95,21.69,29.14,33.55,164790
+43-4141,New Accounts Clerks,22.92,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.36,21.12,26.49,29.29,36860
+43-4151,Order Clerks,22.20,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.08,19.07,26.11,30.54,75200
+43-4161,"Human Resources Assistants, Except Payroll and Timekeeping",24.33,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.95,21.17,28.75,32.83,90220
+43-4171,Receptionists and Information Clerks,18.27,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.83,16.33,21.70,24.01,910180
+43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,21.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.45,18.20,28.68,37.57,118710
+43-4199,"Information and Record Clerks, All Other",23.80,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.28,19.67,28.83,34.34,134920
+43-5011,Cargo and Freight Agents,25.13,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.43,21.98,30.48,38.37,97670
+43-5021,Couriers and Messengers,18.85,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.17,17.34,21.77,24.20,68640
+43-5031,Public Safety Telecommunicators,25.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.94,21.74,30.90,38.38,102500
+43-5032,"Dispatchers, Except Police, Fire, and Ambulance",24.20,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.32,20.56,30.02,37.57,202810
+43-5041,"Meter Readers, Utilities",23.15,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.69,18.95,31.61,41.31,19430
+43-5051,Postal Service Clerks,29.87,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.48,27.28,34.08,36.07,73720
+43-5052,Postal Service Mail Carriers,29.11,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.38,23.53,38.94,38.96,328820
+43-5053,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",28.11,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.89,23.50,36.07,36.19,105200
+43-5061,"Production, Planning, and Expediting Clerks",28.68,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.27,22.99,36.06,41.34,390160
+43-5071,"Shipping, Receiving, and Inventory Clerks",21.76,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.66,18.37,24.79,29.90,816870
+43-5111,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",22.30,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.97,18.84,26.37,29.28,53300
+43-6011,Executive Secretaries and Executive Administrative Assistants,36.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.31,29.52,45.38,52.81,459910
+43-6012,Legal Secretaries and Administrative Assistants,26.72,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.55,21.37,34.60,44.10,156280
+43-6013,Medical Secretaries and Administrative Assistants,22.08,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.27,18.54,24.32,29.10,961610
+43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",22.86,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.00,18.67,27.89,31.90,1706790
+43-9021,Data Entry Keyers,19.88,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.00,17.19,23.27,28.26,127080
+43-9022,Word Processors and Typists,23.69,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.70,19.62,27.73,31.32,35010
+43-9031,Desktop Publishers,26.58,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.16,21.02,35.50,46.23,3350
+43-9041,Insurance Claims and Policy Processing Clerks,23.67,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.06,21.29,29.08,35.38,214260
+43-9051,"Mail Clerks and Mail Machine Operators, Except Postal Service",18.89,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.80,17.05,22.33,26.36,55230
+43-9061,"Office Clerks, General",21.64,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.57,17.48,26.11,31.10,2464940
+43-9071,"Office Machine Operators, Except Computer",19.69,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.27,17.35,23.03,27.87,25130
+43-9081,Proofreaders and Copy Markers,24.58,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.59,19.79,29.99,38.12,4580
+43-9111,Statistical Assistants,24.20,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.30,20.60,30.75,39.42,4710
+43-9199,"Office and Administrative Support Workers, All Other",21.96,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.95,16.50,28.11,34.59,192260
+45-1011,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",28.52,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.75,22.44,36.20,44.12,27960
+45-2011,Agricultural Inspectors,24.01,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.80,20.35,31.01,38.26,14410
+45-2021,Animal Breeders,24.58,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.50,21.31,29.85,43.53,1330
+45-2041,"Graders and Sorters, Agricultural Products",17.18,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.22,16.50,18.39,21.39,25180
+45-2091,Agricultural Equipment Operators,20.06,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.11,17.70,23.12,28.20,28500
+45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",17.15,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.82,16.50,18.67,21.96,265500
+45-2093,"Farmworkers, Farm, Ranch, and Aquacultural Animals",17.63,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.15,14.91,21.97,26.00,32810
+45-2099,"Agricultural Workers, All Other",19.16,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.35,15.93,25.62,36.99,3620
+45-4011,Forest and Conservation Workers,21.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.24,18.00,22.00,27.51,6050
+45-4021,Fallers,25.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.91,19.89,30.48,39.60,3130
+45-4022,Logging Equipment Operators,23.91,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.91,21.14,29.35,35.72,21060
+45-4023,Log Graders and Scalers,22.27,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.80,18.16,27.04,30.00,3070
+45-4029,"Logging Workers, All Other",24.44,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.49,20.15,29.54,33.34,1700
+47-1011,First-Line Supervisors of Construction Trades and Extraction Workers,38.42,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,25.62,30.48,48.78,61.66,812210
+47-2011,Boilermakers,36.74,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.28,31.13,45.88,53.06,10190
+47-2021,Brickmasons and Blockmasons,29.87,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.55,24.57,38.15,48.08,52550
+47-2022,Stonemasons,27.59,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.89,21.85,34.44,41.43,7820
+47-2031,Carpenters,29.12,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.43,23.32,36.94,48.03,670090
+47-2041,Carpet Installers,24.20,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.05,20.18,31.89,39.49,13780
+47-2042,"Floor Layers, Except Carpet, Wood, and Hard Tiles",27.15,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.08,21.95,35.50,46.49,23640
+47-2043,Floor Sanders and Finishers,24.25,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.82,20.00,28.66,33.82,3720
+47-2044,Tile and Stone Setters,26.77,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.86,21.73,33.76,41.40,35850
+47-2051,Cement Masons and Concrete Finishers,27.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.84,22.60,32.15,41.10,206170
+47-2053,Terrazzo Workers and Finishers,36.62,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.16,26.36,55.18,60.64,1180
+47-2061,Construction Laborers,22.66,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.87,18.57,28.72,37.54,1096780
+47-2071,"Paving, Surfacing, and Tamping Equipment Operators",25.64,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.38,21.93,31.12,44.34,41820
+47-2072,Pile Driver Operators,35.24,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.46,28.13,51.17,59.91,2310
+47-2073,Operating Engineers and Other Construction Equipment Operators,28.78,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.28,23.40,37.10,48.60,478090
+47-2081,Drywall and Ceiling Tile Installers,28.33,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.49,22.81,35.69,49.04,83080
+47-2082,Tapers,32.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.00,25.35,42.57,51.50,12840
+47-2111,Electricians,30.38,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.50,23.76,40.36,52.17,757220
+47-2121,Glaziers,27.44,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.93,22.27,32.03,43.17,58480
+47-2131,"Insulation Workers, Floor, Ceiling, and Wall",23.62,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.80,20.77,29.32,37.59,44440
+47-2132,"Insulation Workers, Mechanical",28.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.42,23.13,37.19,48.19,25660
+47-2141,"Painters, Construction and Maintenance",23.75,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.00,21.46,29.65,37.89,225190
+47-2142,Paperhangers,25.07,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.32,21.58,28.93,33.20,1570
+47-2151,Pipelayers,23.56,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.14,21.15,29.52,38.55,33050
+47-2152,"Plumbers, Pipefitters, and Steamfitters",30.67,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.22,24.13,40.92,52.13,465840
+47-2161,Plasterers and Stucco Masons,27.72,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.02,23.06,34.28,46.50,19310
+47-2171,Reinforcing Iron and Rebar Workers,28.35,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.82,23.07,37.17,50.26,13800
+47-2181,Roofers,26.65,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.01,22.24,31.44,39.29,135490
+47-2211,Sheet Metal Workers,29.71,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.57,22.99,39.24,50.79,119770
+47-2221,Structural Iron and Steel Workers,30.18,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.43,23.98,39.74,52.05,68380
+47-2231,Solar Photovoltaic Installers,25.55,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.00,22.45,30.23,38.45,31350
+47-3011,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",22.86,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.42,19.28,27.88,33.69,14170
+47-3012,Helpers--Carpenters,21.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.22,17.66,23.75,27.73,21680
+47-3013,Helpers--Electricians,20.51,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.88,17.71,23.30,28.05,63630
+47-3014,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",19.46,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.00,17.71,23.60,25.00,7490
+47-3015,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",20.36,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.15,17.76,22.94,27.78,44330
+47-3016,Helpers--Roofers,21.23,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.49,17.80,23.54,30.00,6030
+47-3019,"Helpers, Construction Trades, All Other",20.51,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.82,17.80,23.50,28.89,24770
+47-4011,Construction and Building Inspectors,35.91,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.66,28.30,45.54,54.91,146720
+47-4021,Elevator and Escalator Installers and Repairers,52.84,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,28.49,38.12,65.25,76.39,23790
+47-4031,Fence Erectors,23.07,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.22,19.43,28.18,33.66,24480
+47-4041,Hazardous Materials Removal Workers,23.78,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.49,21.50,29.58,39.62,51710
+47-4051,Highway Maintenance Workers,24.16,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.42,20.91,29.35,34.60,154960
+47-4061,Rail-Track Laying and Maintenance Equipment Operators,33.69,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.94,24.65,39.27,42.03,19580
+47-4071,Septic Tank Servicers and Sewer Pipe Cleaners,23.98,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.81,20.93,29.36,35.33,30650
+47-4090,Miscellaneous Construction and Related Workers,24.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.56,20.58,30.02,37.84,28380
+47-5011,"Derrick Operators, Oil and Gas",28.18,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.86,23.98,34.43,39.33,10590
+47-5012,"Rotary Drill Operators, Oil and Gas",32.64,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.60,25.87,39.12,48.97,12600
+47-5013,"Service Unit Operators, Oil and Gas",27.96,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.72,22.83,35.21,46.90,43140
+47-5022,"Excavating and Loading Machine and Dragline Operators, Surface Mining",27.61,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.00,23.03,31.60,39.61,34480
+47-5023,"Earth Drillers, Except Oil and Gas",28.94,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.37,23.99,34.83,40.29,19450
+47-5032,"Explosives Workers, Ordnance Handling Experts, and Blasters",29.51,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.46,23.86,38.64,47.77,5100
+47-5041,Continuous Mining Machine Operators,29.72,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.49,24.81,37.29,41.45,14000
+47-5043,"Roof Bolters, Mining",37.76,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,30.65,34.32,39.36,44.63,2160
+47-5044,"Loading and Moving Machine Operators, Underground Mining",35.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,25.02,29.52,38.05,42.18,5930
+47-5049,"Underground Mining Machine Operators, All Other",33.72,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.57,24.84,39.96,40.87,3180
+47-5051,"Rock Splitters, Quarry",23.44,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.95,20.51,28.86,32.55,3320
+47-5071,"Roustabouts, Oil and Gas",22.58,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.51,18.68,27.94,31.03,44970
+47-5081,Helpers--Extraction Workers,22.95,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.77,19.92,27.84,32.70,6700
+47-5099,"Extraction Workers, All Other",27.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.05,21.33,31.44,39.50,5540
+49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers",38.39,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.85,30.14,48.73,60.96,617500
+49-2011,"Computer, Automated Teller, and Office Machine Repairers",22.99,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.26,18.70,28.78,34.49,65600
+49-2021,"Radio, Cellular, and Tower Equipment Installers and Repairers",30.54,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.38,24.32,39.60,49.99,11140
+49-2022,"Telecommunications Equipment Installers and Repairers, Except Line Installers",30.72,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.27,24.92,39.27,46.51,140920
+49-2091,Avionics Technicians,39.56,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.75,30.72,47.65,54.65,18830
+49-2092,"Electric Motor, Power Tool, and Related Repairers",27.02,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.84,21.73,33.22,40.96,14450
+49-2093,"Electrical and Electronics Installers and Repairers, Transportation Equipment",40.81,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.40,30.56,47.53,56.16,6940
+49-2094,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",35.62,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.52,28.86,42.65,50.77,65010
+49-2095,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",49.53,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,31.60,39.35,57.15,62.46,20720
+49-2096,"Electronic Equipment Installers and Repairers, Motor Vehicles",23.28,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.11,20.82,28.12,33.74,8550
+49-2097,Audiovisual Equipment Installers and Repairers,25.29,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.67,21.39,32.36,40.48,19780
+49-2098,Security and Fire Alarm Systems Installers,28.88,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.65,22.99,35.43,39.01,86340
+49-3011,Aircraft Mechanics and Service Technicians,38.40,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.45,30.11,47.66,61.97,138090
+49-3021,Automotive Body and Related Repairers,26.39,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.74,21.99,33.27,42.28,149310
+49-3022,Automotive Glass Installers and Repairers,22.90,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.01,19.28,28.63,33.97,20310
+49-3023,Automotive Service Technicians and Mechanics,24.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.66,18.70,33.86,39.32,704640
+49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,29.70,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.41,24.30,36.29,42.66,289960
+49-3041,Farm Equipment Mechanics and Service Technicians,27.19,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.01,22.33,31.53,37.86,37870
+49-3042,"Mobile Heavy Equipment Mechanics, Except Engines",31.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.51,27.39,38.11,45.41,176600
+49-3043,Rail Car Repairers,32.46,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.50,26.21,40.66,45.72,21350
+49-3051,Motorboat Mechanics and Service Technicians,27.67,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.76,22.48,32.03,38.14,23220
+49-3052,Motorcycle Mechanics,23.35,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.72,19.01,29.57,35.77,13510
+49-3053,Outdoor Power Equipment and Other Small Engine Mechanics,23.02,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.67,19.56,28.15,32.34,36060
+49-3091,Bicycle Repairers,20.57,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.01,17.48,23.09,26.44,12170
+49-3092,Recreational Vehicle Service Technicians,25.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.37,21.59,30.72,37.48,17430
+49-3093,Tire Repairers and Changers,18.13,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.43,16.68,21.78,24.15,108410
+49-9011,Mechanical Door Repairers,26.79,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.50,22.41,31.56,37.63,27120
+49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door",35.74,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.07,26.42,46.69,54.09,48240
+49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",29.33,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.25,23.25,37.05,45.78,409670
+49-9031,Home Appliance Repairers,24.51,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.40,21.05,30.47,38.78,32150
+49-9041,Industrial Machinery Mechanics,31.02,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.17,26.45,37.88,45.76,439640
+49-9043,"Maintenance Workers, Machinery",29.25,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.19,23.52,36.16,42.57,60020
+49-9044,Millwrights,31.59,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.25,27.11,39.18,45.00,40330
+49-9045,"Refractory Materials Repairers, Except Brickmasons",29.47,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.52,24.06,36.06,41.59,1080
+49-9051,Electrical Power-Line Installers and Repairers,45.83,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.74,32.34,52.76,61.87,131070
+49-9052,Telecommunications Line Installers and Repairers,35.73,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.79,26.11,46.08,49.85,97720
+49-9061,Camera and Photographic Equipment Repairers,25.35,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.50,20.02,31.77,40.35,1650
+49-9062,Medical Equipment Repairers,29.64,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.51,22.82,37.74,47.25,65990
+49-9063,Musical Instrument Repairers and Tuners,22.32,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.01,18.11,28.09,34.42,5380
+49-9064,Watch and Clock Repairers,32.32,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.46,22.91,43.99,52.88,1310
+49-9069,"Precision Instrument and Equipment Repairers, All Other",33.17,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.30,24.56,40.57,49.52,9400
+49-9071,"Maintenance and Repair Workers, General",23.84,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.00,19.64,30.10,37.11,1529700
+49-9081,Wind Turbine Service Technicians,30.83,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.67,28.29,37.51,44.45,9980
+49-9091,"Coin, Vending, and Amusement Machine Servicers and Repairers",22.81,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.50,19.11,27.94,31.91,26410
+49-9092,Commercial Divers,35.09,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.83,26.35,48.82,75.86,3450
+49-9094,Locksmiths and Safe Repairers,24.68,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.08,20.75,31.04,38.17,15040
+49-9095,Manufactured Building and Mobile Home Installers,22.11,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.04,17.21,24.99,29.24,3020
+49-9096,Riggers,30.12,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.56,23.18,38.55,47.04,22530
+49-9097,Signal and Track Switch Repairers,44.45,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,30.10,38.33,47.75,57.48,8720
+49-9098,"Helpers--Installation, Maintenance, and Repair Workers",19.05,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.09,16.78,22.55,26.87,95580
+49-9099,"Installation, Maintenance, and Repair Workers, All Other",23.67,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.35,20.28,29.76,37.04,176300
+51-1011,First-Line Supervisors of Production and Operating Workers,35.79,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.66,28.19,44.08,52.28,673430
+51-2011,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",31.43,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.74,28.17,40.10,51.68,34020
+51-2021,"Coil Winders, Tapers, and Finishers",23.18,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.05,20.21,28.26,30.43,12840
+51-2028,"Electrical, Electronic, and Electromechanical Assemblers, Except Coil Winders, Tapers, and Finishers",22.04,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.00,18.45,24.84,30.27,246970
+51-2031,Engine and Other Machine Assemblers,25.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.51,21.75,36.02,37.38,34000
+51-2041,Structural Metal Fabricators and Fitters,24.68,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.25,21.93,29.45,34.75,52360
+51-2051,Fiberglass Laminators and Fabricators,22.54,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.75,18.96,26.20,30.65,16170
+51-2061,Timing Device Assemblers and Adjusters,30.11,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.41,13.96,34.97,37.63,250
+51-2090,Miscellaneous Assemblers and Fabricators,21.47,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.00,17.97,24.61,31.19,1405030
+51-3011,Bakers,17.86,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.52,15.70,21.33,23.57,236200
+51-3021,Butchers and Meat Cutters,19.30,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.17,17.07,23.10,27.94,136430
+51-3022,"Meat, Poultry, and Fish Cutters and Trimmers",18.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.42,17.00,21.24,23.15,145700
+51-3023,Slaughterers and Meat Packers,19.29,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.03,17.38,22.54,24.56,69950
+51-3091,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",21.54,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.98,18.05,24.37,30.14,20370
+51-3092,Food Batchmakers,20.33,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.38,17.47,23.88,28.34,174520
+51-3093,Food Cooking Machine Operators and Tenders,20.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.23,17.40,22.78,26.16,31250
+51-3099,"Food Processing Workers, All Other",19.08,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.49,17.51,21.22,23.05,65000
+51-4021,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",22.94,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.65,19.45,27.33,30.63,60840
+51-4022,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",23.57,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.69,20.40,28.91,33.04,8930
+51-4023,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",24.10,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.12,21.16,29.75,33.80,25250
+51-4031,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",22.27,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.19,18.69,26.64,31.50,171200
+51-4032,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",23.60,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.45,20.05,27.85,32.89,4680
+51-4033,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",22.38,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.36,18.94,26.10,30.10,67000
+51-4034,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",24.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.63,20.79,29.18,33.51,16710
+51-4035,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",25.39,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.19,21.74,31.20,38.96,12460
+51-4041,Machinists,28.24,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.85,22.87,32.55,38.47,287050
+51-4051,Metal-Refining Furnace Operators and Tenders,26.17,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.85,22.15,30.20,35.81,16780
+51-4052,"Pourers and Casters, Metal",24.91,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.50,21.73,29.67,34.63,4560
+51-4061,"Model Makers, Metal and Plastic",30.45,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.12,22.77,41.70,47.60,2610
+51-4062,"Patternmakers, Metal and Plastic",27.89,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.42,23.59,33.63,39.71,1470
+51-4071,Foundry Mold and Coremakers,23.13,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.87,20.13,27.57,30.12,12790
+51-4072,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",21.32,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.43,17.92,24.53,29.62,150470
+51-4081,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",22.68,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.20,18.95,27.79,35.79,124590
+51-4111,Tool and Die Makers,30.79,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.48,24.75,37.87,44.56,56930
+51-4121,"Welders, Cutters, Solderers, and Brazers",25.84,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.87,22.50,30.29,37.28,416210
+51-4122,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",23.04,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.72,19.50,27.59,31.99,31600
+51-4191,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",23.44,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.92,19.55,28.08,31.90,14000
+51-4192,"Layout Workers, Metal and Plastic",30.71,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.22,24.48,38.21,45.12,5970
+51-4193,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",21.14,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.25,17.91,23.85,29.02,32410
+51-4194,"Tool Grinders, Filers, and Sharpeners",24.07,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.99,19.61,29.88,37.10,5600
+51-4199,"Metal Workers and Plastic Workers, All Other",22.09,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.99,18.84,26.01,31.50,15900
+51-5111,Prepress Technicians and Workers,23.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.22,19.68,28.16,31.77,23840
+51-5112,Printing Press Operators,22.01,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.03,17.98,26.80,30.54,144260
+51-5113,Print Binding and Finishing Workers,20.33,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.49,17.75,23.62,28.44,33180
+51-6011,Laundry and Dry-Cleaning Workers,16.78,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.19,14.60,18.06,20.77,198040
+51-6021,"Pressers, Textile, Garment, and Related Materials",16.85,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.07,14.36,18.24,20.70,26120
+51-6031,Sewing Machine Operators,17.63,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.39,15.37,20.59,23.00,104880
+51-6041,Shoe and Leather Workers and Repairers,18.17,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.56,15.03,21.96,25.26,7450
+51-6042,Shoe Machine Operators and Tenders,17.14,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,12.77,13.99,20.72,22.94,3280
+51-6051,"Sewers, Hand",17.54,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.31,16.03,19.58,22.87,2190
+51-6052,"Tailors, Dressmakers, and Custom Sewers",20.02,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.38,16.94,24.14,30.61,13920
+51-6061,Textile Bleaching and Dyeing Machine Operators and Tenders,18.36,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.57,17.16,21.77,23.12,5310
+51-6062,"Textile Cutting Machine Setters, Operators, and Tenders",18.64,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.78,16.46,21.74,23.76,9000
+51-6063,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",19.01,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.40,17.50,21.74,23.62,13030
+51-6064,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",18.59,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.29,17.51,20.65,23.76,22020
+51-6091,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",22.29,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.26,18.92,27.54,30.73,12850
+51-6092,Fabric and Apparel Patternmakers,30.17,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.25,20.49,45.16,59.39,2950
+51-6093,Upholsterers,22.28,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.24,17.95,26.24,30.66,20140
+51-6099,"Textile, Apparel, and Furnishings Workers, All Other",17.93,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.04,16.50,21.45,25.35,13530
+51-7011,Cabinetmakers and Bench Carpenters,22.44,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.14,18.67,26.81,30.64,77170
+51-7021,Furniture Finishers,21.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.46,18.11,23.91,29.34,14480
+51-7031,"Model Makers, Wood",27.19,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.73,18.10,41.90,47.14,280
+51-7032,"Patternmakers, Wood",23.86,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.08,19.79,28.53,40.28,220
+51-7041,"Sawing Machine Setters, Operators, and Tenders, Wood",20.56,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.85,17.55,23.37,27.97,40850
+51-7042,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",20.86,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.44,17.84,23.42,27.32,61420
+51-7099,"Woodworkers, All Other",21.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.67,17.46,26.53,30.84,5490
+51-8011,Nuclear Power Reactor Operators,59.08,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,47.42,52.61,62.73,71.78,5150
+51-8012,Power Distributors and Dispatchers,51.31,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,34.83,43.37,62.95,74.17,8520
+51-8013,Power Plant Operators,49.06,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,29.71,38.31,57.25,63.44,29320
+51-8021,Stationary Engineers and Boiler Operators,37.80,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,24.32,30.37,48.63,60.28,28250
+51-8031,Water and Wastewater Treatment Plant and System Operators,28.86,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.80,23.10,35.95,43.78,128490
+51-8091,Chemical Plant and System Operators,37.56,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,23.27,29.01,47.44,53.81,16610
+51-8092,Gas Plant Operators,42.22,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,29.50,36.96,48.49,55.54,18030
+51-8093,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",46.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,27.46,37.27,51.12,55.71,33160
+51-8099,"Plant and System Operators, All Other",30.03,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.57,23.51,37.73,45.46,14080
+51-9011,Chemical Equipment Operators and Tenders,27.90,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.00,22.10,35.62,44.35,139630
+51-9012,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",24.81,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.40,21.35,30.74,38.34,60100
+51-9021,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",23.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.56,19.44,28.87,33.29,26000
+51-9022,"Grinding and Polishing Workers, Hand",20.51,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.09,18.00,24.03,29.23,10510
+51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders",23.55,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.69,20.60,28.78,33.75,94920
+51-9031,"Cutters and Trimmers, Hand",18.28,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,12.80,16.37,23.01,27.82,6060
+51-9032,"Cutting and Slicing Machine Setters, Operators, and Tenders",22.39,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.27,18.96,25.87,29.39,44980
+51-9041,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",22.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.65,18.44,25.28,30.51,58770
+51-9051,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",23.10,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.29,19.77,28.77,33.56,14280
+51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers",23.35,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.07,19.18,29.54,37.44,597370
+51-9071,Jewelers and Precious Stone and Metal Workers,25.26,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.11,19.00,33.56,42.09,22440
+51-9081,Dental Laboratory Technicians,23.85,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.62,19.43,29.84,36.99,34410
+51-9082,Medical Appliance Technicians,23.09,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.55,20.29,29.12,36.41,11280
+51-9083,Ophthalmic Laboratory Technicians,18.97,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.12,17.53,22.60,27.59,18660
+51-9111,Packaging and Filling Machine Operators and Tenders,20.78,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.06,17.72,23.59,28.86,379060
+51-9123,"Painting, Coating, and Decorating Workers",20.00,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.13,17.80,24.21,29.24,7940
+51-9124,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",23.20,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.43,19.52,28.69,35.93,158740
+51-9141,Semiconductor Processing Technicians,24.73,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.12,21.94,31.25,39.68,31460
+51-9151,Photographic Process Workers and Processing Machine Operators,19.52,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.47,16.91,24.11,33.08,4800
+51-9161,Computer Numerically Controlled Tool Operators,24.37,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.34,21.60,29.69,35.53,169450
+51-9162,Computer Numerically Controlled Tool Programmers,32.75,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.85,28.01,39.37,48.23,28500
+51-9191,Adhesive Bonding Machine Operators and Tenders,22.34,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.12,17.90,25.77,29.24,11500
+51-9192,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",20.93,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.25,17.94,23.71,28.16,14760
+51-9193,Cooling and Freezing Equipment Operators and Tenders,19.87,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.07,17.49,23.82,29.97,6900
+51-9194,Etchers and Engravers,20.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.49,17.98,25.51,30.46,7750
+51-9195,"Molders, Shapers, and Casters, Except Metal and Plastic",22.20,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.24,18.88,25.48,29.58,33190
+51-9196,"Paper Goods Machine Setters, Operators, and Tenders",24.17,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.93,21.60,28.93,33.81,96130
+51-9197,Tire Builders,27.59,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.31,23.03,30.95,35.91,20770
+51-9198,Helpers--Production Workers,18.78,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.97,16.93,22.11,25.68,165700
+51-9199,"Production Workers, All Other",19.29,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.00,17.32,23.56,29.58,251700
+53-1041,Aircraft Cargo Handling Supervisors,27.97,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.04,23.95,37.75,44.31,9760
+53-1047,"First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors",30.23,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.85,24.07,37.58,46.23,623640
+53-2011,"Airline Pilots, Copilots, and Flight Engineers",,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,103560
+53-2012,Commercial Pilots,,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,47630
+53-2021,Air Traffic Controllers,71.19,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,37.70,50.25,91.62,103.66,22510
+53-2022,Airfield Operations Specialists,27.33,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.25,20.19,37.18,49.10,15190
+53-2031,Flight Attendants,,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,,,,,131650
+53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",17.04,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.15,14.78,18.47,22.10,12630
+53-3031,Driver/Sales Workers,18.64,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,10.86,14.52,23.56,28.84,409180
+53-3032,Heavy and Tractor-Trailer Truck Drivers,28.19,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.30,23.06,33.23,38.17,2062040
+53-3033,Light Truck Drivers,21.57,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.81,17.92,25.15,38.61,983300
+53-3051,"Bus Drivers, School",23.04,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.06,18.58,28.09,31.60,402930
+53-3052,"Bus Drivers, Transit and Intercity",28.39,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.25,22.85,33.99,40.72,159240
+53-3053,Shuttle Drivers and Chauffeurs,17.93,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.51,15.73,21.97,26.47,248530
+53-3054,Taxi Drivers,20.24,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.66,18.17,29.31,36.44,41050
+53-3099,"Motor Vehicle Operators, All Other",17.87,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,12.76,15.01,23.55,31.97,46880
+53-4011,Locomotive Engineers,39.14,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,29.17,36.15,44.84,52.51,33470
+53-4013,"Rail Yard Engineers, Dinkey Operators, and Hostlers",29.14,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.41,25.37,38.63,48.21,3920
+53-4022,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",33.10,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.95,27.80,36.82,41.63,12400
+53-4031,Railroad Conductors and Yardmasters,37.50,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,28.24,31.54,40.30,52.78,46440
+53-4041,Subway and Streetcar Operators,41.53,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,26.53,29.80,43.34,43.34,10200
+53-4099,"Rail Transportation Workers, All Other",27.10,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.27,22.87,35.62,39.99,1120
+53-5011,Sailors and Marine Oilers,24.77,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.61,19.92,32.50,40.20,31670
+53-5021,"Captains, Mates, and Pilots of Water Vessels",44.45,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.80,30.71,61.14,82.04,36850
+53-5022,Motorboat Operators,22.85,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.59,20.56,33.18,40.64,2480
+53-5031,Ship Engineers,52.66,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,27.82,39.49,65.27,79.56,8400
+53-6011,Bridge and Lock Tenders,27.74,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.51,18.58,33.47,36.23,3040
+53-6021,Parking Attendants,16.90,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.00,14.41,18.11,21.42,137880
+53-6031,Automotive and Watercraft Service Attendants,17.15,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.76,15.05,18.90,22.14,102010
+53-6032,Aircraft Service Attendants,19.45,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.26,17.18,22.52,27.70,31300
+53-6041,Traffic Technicians,28.41,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.79,22.33,36.47,40.93,7860
+53-6051,Transportation Inspectors,44.28,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.39,28.26,52.35,66.67,24500
+53-6061,Passenger Attendants,18.14,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.45,15.02,20.04,22.40,27110
+53-6099,"Transportation Workers, All Other",21.95,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.91,18.39,29.04,38.24,13550
+53-7011,Conveyor Operators and Tenders,20.39,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.39,18.35,23.33,28.59,22930
+53-7021,Crane and Tower Operators,32.73,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,20.50,25.29,40.00,49.79,42890
+53-7031,Dredge Operators,23.86,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,19.75,22.32,29.84,35.65,1040
+53-7041,Hoist and Winch Operators,27.14,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.13,20.53,45.36,56.83,2600
+53-7051,Industrial Truck and Tractor Operators,22.32,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,17.71,19.24,26.33,30.06,774420
+53-7061,Cleaners of Vehicles and Equipment,17.23,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.17,14.62,19.73,22.89,380430
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand",19.35,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.03,17.35,22.56,26.51,2950280
+53-7063,Machine Feeders and Offbearers,19.82,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,15.49,17.51,23.31,27.96,42330
+53-7064,"Packers and Packagers, Hand",17.44,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,13.41,15.49,20.70,22.65,559820
+53-7065,Stockers and Order Fillers,17.95,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,14.48,16.56,21.47,23.68,2833810
+53-7071,Gas Compressor and Gas Pumping Station Operators,37.17,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,22.20,28.17,43.76,47.84,3510
+53-7072,"Pump Operators, Except Wellhead Pumpers",29.70,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.95,22.86,37.12,44.14,9780
+53-7073,Wellhead Pumpers,33.63,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,21.20,25.16,39.52,47.20,17990
+53-7081,Refuse and Recyclable Material Collectors,23.89,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.15,18.79,29.82,36.49,147240
+53-7121,"Tank Car, Truck, and Ship Loaders",28.30,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,18.97,22.26,33.69,39.98,10700
+53-7199,"Material Moving Workers, All Other",20.10,2025-05,"United States (national, cross-industry)",https://www.bls.gov/oes/special-requests/oesm25nat.zip,16.50,17.59,24.14,30.20,23480

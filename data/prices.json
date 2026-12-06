@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "captured_at_utc": "2026-12-06T21:41:46+00:00",
+  "plans": [
+    {
+      "id": "zoho_fsm_professional",
+      "vendor": "Zoho",
+      "plan": "FSM Professional",
+      "currency": "USD",
+      "user_limit": 200,
+      "capacity_kind": "appointments",
+      "tiers": [
+        {
+          "max_appointments": 60,
+          "monthly_usd": "45.00",
+          "annual_usd": "420.00"
+        },
+        {
+          "max_appointments": 100,
+          "monthly_usd": "75.00",
+          "annual_usd": "720.00"
+        },
+        {
+          "max_appointments": 150,
+          "monthly_usd": "110.00",
+          "annual_usd": "1080.00"
+        },
+        {
+          "max_appointments": 200,
+          "monthly_usd": "150.00",
+          "annual_usd": "1440.00"
+        },
+        {
+          "max_appointments": 300,
+          "monthly_usd": "200.00",
+          "annual_usd": "1920.00"
+        },
+        {
+          "max_appointments": 400,
+          "monthly_usd": "250.00",
+          "annual_usd": "2400.00"
+        },
+        {
+          "max_appointments": 500,
+          "monthly_usd": "300.00",
+          "annual_usd": "3000.00"
+        },
+        {
+          "max_appointments": 750,
+          "monthly_usd": "375.00",
+          "annual_usd": "3720.00"
+        },
+        {
+          "max_appointments": 1000,
+          "monthly_usd": "450.00",
+          "annual_usd": "4440.00"
+        },
+        {
+          "max_appointments": 1250,
+          "monthly_usd": "525.00",
+          "annual_usd": "5160.00"
+        },
+        {
+          "max_appointments": 1500,
+          "monthly_usd": "600.00",
+          "annual_usd": "6000.00"
+        },
+        {
+          "max_appointments": 2000,
+          "monthly_usd": "750.00",
+          "annual_usd": "7440.00"
+        },
+        {
+          "max_appointments": 3000,
+          "monthly_usd": "1000.00",
+          "annual_usd": "9960.00"
+        },
+        {
+          "max_appointments": 4000,
+          "monthly_usd": "1200.00",
+          "annual_usd": "12000.00"
+        },
+        {
+          "max_appointments": 5000,
+          "monthly_usd": "1400.00",
+          "annual_usd": "13920.00"
+        },
+        {
+          "max_appointments": 6000,
+          "monthly_usd": "1550.00",
+          "annual_usd": "15480.00"
+        },
+        {
+          "max_appointments": 7000,
+          "monthly_usd": "1700.00",
+          "annual_usd": "16920.00"
+        },
+        {
+          "max_appointments": 8000,
+          "monthly_usd": "1835.00",
+          "annual_usd": "18240.00"
+        },
+        {
+          "max_appointments": 9000,
+          "monthly_usd": "1955.00",
+          "annual_usd": "19440.00"
+        },
+        {
+          "max_appointments": 10000,
+          "monthly_usd": "2075.00",
+          "annual_usd": "20640.00"
+        },
+        {
+          "max_appointments": 12500,
+          "monthly_usd": "2325.00",
+          "annual_usd": "23160.00"
+        },
+        {
+          "max_appointments": 15000,
+          "monthly_usd": "2575.00",
+          "annual_usd": "25680.00"
+        },
+        {
+          "max_appointments": 17500,
+          "monthly_usd": "2800.00",
+          "annual_usd": "27960.00"
+        },
+        {
+          "max_appointments": 20000,
+          "monthly_usd": "3025.00",
+          "annual_usd": "30240.00"
+        },
+        {
+          "max_appointments": 25000,
+          "monthly_usd": "3425.00",
+          "annual_usd": "34200.00"
+        },
+        {
+          "max_appointments": 30000,
+          "monthly_usd": "3825.00",
+          "annual_usd": "38160.00"
+        },
+        {
+          "max_appointments": 35000,
+          "monthly_usd": "4175.00",
+          "annual_usd": "41640.00"
+        },
+        {
+          "max_appointments": 40000,
+          "monthly_usd": "4525.00",
+          "annual_usd": "45240.00"
+        },
+        {
+          "max_appointments": 50000,
+          "monthly_usd": "5125.00",
+          "annual_usd": "51240.00"
+        }
+      ],
+      "source_url": "https://help.zoho.com/portal/en/kb/fsm/getting-started/articles/fsm-pricing",
+      "verified_date": "2026-12-06",
+      "notes": [
+        "Total published plan price for the selected appointment allowance; do not add a separate base charge.",
+        "Monthly price is per month; annual price is the total for a full year.",
+        "The workload input must represent billable appointment usage, which can exceed job count for work spanning multiple dates.",
+        "Select the smallest documented allowance covering the workload; do not interpolate or extrapolate beyond published tiers.",
+        "Published user allowance is 200. Workflow suitability and actual implementation effort were not tested.",
+        "Taxes, payment-processing charges, external integrations, and unpriced add-ons are excluded."
+      ]
+    },
+    {
+      "id": "housecall_pro_essentials",
+      "vendor": "Housecall Pro",
+      "plan": "Essentials",
+      "currency": "USD",
+      "user_limit": 5,
+      "capacity_kind": "none",
+      "tiers": [
+        {
+          "max_appointments": null,
+          "monthly_usd": "189.00",
+          "annual_usd": "1788.00"
+        }
+      ],
+      "source_url": "https://www.housecallpro.com/pricing/",
+      "verified_date": "2026-12-06",
+      "notes": [
+        "Standard advertised plan for five included users; introductory offers are excluded.",
+        "The annual cost is 12 times the published annual-billing equivalent of USD 149 per month. It is an annual cost basis, not an asserted payment schedule.",
+        "No appointment-based subscription tier is modeled. This does not establish unlimited capacity or feasibility at the selected workload.",
+        "Industry-specific packages and individually quoted terms may differ; the model uses the observed standard pricing.",
+        "Taxes, payment processing, hardware, additional users, and unpriced add-ons are excluded.",
+        "Vendor functionality and suitability have not been independently tested."
+      ]
+    }
+  ]
+}

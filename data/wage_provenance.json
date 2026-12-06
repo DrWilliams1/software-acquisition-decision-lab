@@ -1,0 +1,101 @@
+{
+  "captured_at_utc": "2026-12-06T21:41:03+00:00",
+  "dataset_title": "May 2025 National Occupational Employment and Wage Estimates",
+  "embedded_workbook": {
+    "bytes": 289615,
+    "member": "oesm25nat/national_M2025_dl.xlsx",
+    "sha256": "852250997ceff9b721ff68f63e877d818f9c1ec8b1b69dd367958faedd5282b2",
+    "sheet": "national_M2025_dl"
+  },
+  "files": {
+    "bls_oesm25nat.zip": {
+      "bytes": 279525,
+      "sha256": "b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af",
+      "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip"
+    },
+    "wages.csv": {
+      "bytes": 153615,
+      "sha256": "3bab718b453c1c5ab7c6278befa8ccae4587926fb12735e53cdcfa4a4dd9d792"
+    }
+  },
+  "geography": "United States (national, cross-industry)",
+  "landing_url": "https://www.bls.gov/oes/tables.htm",
+  "license": {
+    "note": "BLS states its published materials are public domain except previously copyrighted photographs and illustrations. This project attributes the data and does not reuse BLS emblems.",
+    "status": "BLS public-domain data",
+    "url": "https://www.bls.gov/opub/copyright-information.htm"
+  },
+  "limitations": [
+    "These are published survey-based occupation estimates, not individual salaries, current job offers, contractor bill rates, or observed project invoices.",
+    "Reference period is May 2025. Capture time does not make the estimates current December 2026 wages.",
+    "The national cross-industry median is not specific to location, industry, experience, skill mix, or the project team.",
+    "OEWS wages exclude employer supplementary benefits and several forms of premium pay; scenario overhead is a separate assumption.",
+    "The source detailed designation includes OEWS combinations or broader occupations where more detailed estimates are unavailable.",
+    "Unavailable hourly observations remain blank, never zero or an annual-wage/2080 imputation. Original markers and other fields remain in the exact source ZIP.",
+    "Wage percentile observations are population wage distributions, not confidence intervals for a software project cost.",
+    "Only four mapped role medians feed the default cost model; all 830 detailed source rows are retained for benchmark inspection."
+  ],
+  "methodology_url": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+  "occupation_levels": {
+    "broad": 454,
+    "detailed": 830,
+    "major": 22,
+    "minor": 94,
+    "total": 1
+  },
+  "published_median_rows": 772,
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "record_count": 830,
+  "reference_period": "2025-05",
+  "role_medians": {
+    "analyst": {
+      "median_hourly": "50.89",
+      "occupation_code": "15-1211",
+      "occupation_title": "Computer Systems Analysts"
+    },
+    "developer": {
+      "median_hourly": "65.38",
+      "occupation_code": "15-1252",
+      "occupation_title": "Software Developers"
+    },
+    "support": {
+      "median_hourly": "29.74",
+      "occupation_code": "15-1232",
+      "occupation_title": "Computer User Support Specialists"
+    },
+    "tester": {
+      "median_hourly": "50.14",
+      "occupation_code": "15-1253",
+      "occupation_title": "Software Quality Assurance Analysts and Testers"
+    }
+  },
+  "schema_version": 1,
+  "selection": "O_GROUP == 'detailed'; national cross-industry, all reported ownership sectors",
+  "source_markers": {
+    "#": "Wage equal to or greater than $115/hour or $239,200/year in the workbook field notes; not an exact amount.",
+    "*": "Wage estimate not available; can include annual-only occupations.",
+    "**": "Employment estimate not available."
+  },
+  "source_nonnumeric_markers": {
+    "employment": {},
+    "hourly_p10": {
+      "*": 58
+    },
+    "hourly_p25": {
+      "*": 58
+    },
+    "hourly_p75": {
+      "*": 58
+    },
+    "hourly_p90": {
+      "*": 58
+    },
+    "median_hourly": {
+      "*": 58
+    }
+  },
+  "source_rows": 1401,
+  "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+  "transformation": "Parse literal XLSX cells from the retained official ZIP; select detailed rows; retain original occupation codes and titles; format numeric hourly amounts to two decimals, allowing only sub-nanodollar Excel serialization tails; map unavailable or threshold-only markers to blank; sort by occupation code; write UTF-8 CSV.",
+  "unavailable_median_rows": 58
+}

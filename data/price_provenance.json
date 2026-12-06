@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "captured_at_utc": "2026-12-06T21:41:46+00:00",
+  "observation_type": "Manually checked public vendor price facts; fixed historical snapshot, not a live quote",
+  "plan_count": 2,
+  "tier_count": 30,
+  "price_observation_count": 60,
+  "currency": "USD",
+  "files": {
+    "prices.json": {
+      "sha256": "c1087f8075695240aa58b40c6feff5579a636392ca471ac4957aa5fb44f7cb7e",
+      "bytes": 6021
+    }
+  },
+  "sources": [
+    {
+      "id": "zoho_pricing",
+      "publisher": "Zoho",
+      "url": "https://help.zoho.com/portal/en/kb/fsm/getting-started/articles/fsm-pricing",
+      "accessed_date": "2026-12-06",
+      "retrieved_at_utc": "2026-12-06T21:41:39+00:00",
+      "http_status": 200,
+      "http_response_bytes": 34138,
+      "http_response_sha256": "889f9bb677c1d81d6c19368a83245e2031fa643bf902302cfab5dfe72c0f9488",
+      "raw_response_retained": false,
+      "scope": "Professional column of the USD volume table and published user allowance. All 29 listed allowances from 60 through 50,000 appointments were transcribed and checked.",
+      "plan_ids": [
+        "zoho_fsm_professional"
+      ]
+    },
+    {
+      "id": "zoho_usage",
+      "publisher": "Zoho",
+      "url": "https://help.zoho.com/portal/en/kb/fsm/work-order-management/articles/service-appointments",
+      "accessed_date": "2026-12-06",
+      "scope": "Appointment Usage Calculation section: the count can depend on distinct dates in timesheets. The model input therefore represents billable appointment usage rather than a guaranteed one-job/one-unit conversion.",
+      "plan_ids": [
+        "zoho_fsm_professional"
+      ]
+    },
+    {
+      "id": "housecall_pricing",
+      "publisher": "Housecall Pro",
+      "url": "https://www.housecallpro.com/pricing/",
+      "accessed_date": "2026-12-06",
+      "retrieved_at_utc": "2026-12-06T21:41:42+00:00",
+      "http_status": 200,
+      "http_response_bytes": 477753,
+      "http_response_sha256": "07d80615e833f220818e0dbda63c3fee9a6dc820b521b5f5543ce3204763bf8a",
+      "raw_response_retained": false,
+      "scope": "Essentials standard prices, annual/monthly billing alternatives, five included users, USD and excluded sales tax. Introductory promotional prices were not selected.",
+      "plan_ids": [
+        "housecall_pro_essentials"
+      ]
+    },
+    {
+      "id": "housecall_billing_context",
+      "publisher": "Housecall Pro",
+      "url": "https://www.housecallpro.com/llm-info/",
+      "accessed_date": "2026-12-06",
+      "retrieved_at_utc": "2026-12-06T21:41:46+00:00",
+      "http_status": 200,
+      "http_response_bytes": 169714,
+      "http_response_sha256": "a417444bd70db7df4bce95fac9db07c9ae9110f194540c457e3badaef44e7e17",
+      "raw_response_retained": false,
+      "source_page_updated_date": "2026-09-10",
+      "source_price_reference": "July 2026",
+      "scope": "Corroborates standard Essentials monthly billing at USD189 and annual-billing equivalent at USD149/month, with five users. These values agree with the current pricing page.",
+      "plan_ids": [
+        "housecall_pro_essentials"
+      ]
+    },
+    {
+      "id": "housecall_billing_crosscheck",
+      "publisher": "Housecall Pro",
+      "url": "https://www.housecallpro.com/industries/pest-control-software/",
+      "accessed_date": "2026-12-06",
+      "scope": "Pricing FAQ corroborates the standard five-user Essentials USD149 annual-billing equivalent versus USD189 monthly rate; used only for billing clarification, not to certify industry suitability.",
+      "plan_ids": [
+        "housecall_pro_essentials"
+      ]
+    }
+  ],
+  "transformations": [
+    "Keep plan-level prices in decimal USD strings; no currency conversion.",
+    "Zoho monthly and annual table columns are copied as total plan prices for each allowance. The base price is not added again.",
+    "Housecall Pro annual_usd is the arithmetic conversion 149.00 * 12 = 1788.00; monthly_usd is the standard monthly-billing amount 189.00.",
+    "The calculator chooses a documented Zoho allowance covering the requested billable appointment usage. It does not interpolate.",
+    "No appointment tier was established for Housecall Pro; capacity_kind 'none' is a modeling convention, not an unlimited-capacity claim.",
+    "Only quantitative price/capacity facts and explanatory notes are distributed. Complete commercial webpages are not redistributed."
+  ],
+  "exclusions": [
+    {
+      "vendor": "Jobber",
+      "url": "https://www.getjobber.com/pricing/",
+      "accessed_date": "2026-12-06",
+      "reason": "The observed default pricing view was a one-user selection; team and billing-commitment alternatives were not reconciled into a single verified five-user standard quote for this snapshot. No price from the earlier case document was carried forward. This omission does not mean the product is unavailable or unsuitable."
+    }
+  ],
+  "verification_limits": [
+    "prices.json is hash-verifiable offline. This establishes local snapshot integrity, not continued vendor pricing or correctness of a future quote.",
+    "HTTP response hashes identify separate raw fetches, which are not redistributed; source facts were checked in readable primary pages. Those raw response hashes cannot be rechecked offline from this repository.",
+    "Public prices can vary by industry, region, commitment, promotion, add-ons, and negotiated terms. No trial, account, purchase, or vendor pilot was performed.",
+    "Annual-billing equivalent is an annual modeled cost; the model does not assert cash-flow timing, cancellation rights, refund terms, or tax liability.",
+    "Feature fit, service quality, operational capacity, and realized savings were not measured."
+  ],
+  "rights": "Vendor names and source material remain their owners' property. This project distributes factual observations and does not grant rights to vendor branding or relicense commercial source pages under its code license."
+}
