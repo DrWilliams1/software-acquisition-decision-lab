@@ -1,0 +1,12 @@
+.local/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+refreshed_wages/
+.DS_Store
+Thumbs.db
