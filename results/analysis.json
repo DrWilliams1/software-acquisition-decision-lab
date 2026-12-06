@@ -1,0 +1,1466 @@
+{
+  "analysis_type": "Modeled full-year acquisition cost scenarios using real wage and advertised-price observations",
+  "baseline": {
+    "currency": "USD",
+    "exclusions": [
+      "Taxes and payment-processing charges",
+      "Revenue, savings, or ROI",
+      "Financing, discounting, and inflation adjustment",
+      "Downtime, exit, and unpriced add-on costs"
+    ],
+    "interpretation": "Modeled ownership costs under the selected assumptions, not observed project costs, realized savings, vendor quotes, or a purchase recommendation.",
+    "model_version": "1.0",
+    "options": [
+      {
+        "annual_rows": [
+          {
+            "cumulative": "110342.68",
+            "hosting_or_integration": "2000.00",
+            "labor": "12055.06",
+            "subscription": "0.00",
+            "total": "110342.68",
+            "upfront": "96287.62",
+            "year": 1
+          },
+          {
+            "cumulative": "124799.39",
+            "hosting_or_integration": "2040.00",
+            "labor": "12416.71",
+            "subscription": "0.00",
+            "total": "14456.71",
+            "upfront": "0.00",
+            "year": 2
+          },
+          {
+            "cumulative": "139669.40",
+            "hosting_or_integration": "2080.80",
+            "labor": "12789.21",
+            "subscription": "0.00",
+            "total": "14870.01",
+            "upfront": "0.00",
+            "year": 3
+          },
+          {
+            "cumulative": "154964.71",
+            "hosting_or_integration": "2122.42",
+            "labor": "13172.89",
+            "subscription": "0.00",
+            "total": "15295.31",
+            "upfront": "0.00",
+            "year": 4
+          },
+          {
+            "cumulative": "170697.64",
+            "hosting_or_integration": "2164.86",
+            "labor": "13568.07",
+            "subscription": "0.00",
+            "total": "15732.93",
+            "upfront": "0.00",
+            "year": 5
+          }
+        ],
+        "assumptions": [
+          "The entered implementation hours can deliver the required scope; feasibility is not verified.",
+          "BLS wage medians are employee wages, not contractor rates or complete employer costs; the overhead input is a separate assumption.",
+          "Contingency is applied once to rounded upfront loaded labor, tools, and migration.",
+          "Maintenance, support, and hosting begin in year 1 and continue for the full horizon."
+        ],
+        "available": true,
+        "id": "custom",
+        "label": "Custom build",
+        "reason": null,
+        "recurring_basis": {
+          "hosting_or_integration": "2000.00",
+          "labor": "12055.06",
+          "subscription": "0.00"
+        },
+        "subscription_basis": null,
+        "total_cost": "170697.64",
+        "upfront_breakdown": {
+          "contingency": "8753.42",
+          "loaded_labor": "74534.20",
+          "migration": "8000.00",
+          "tools": "5000.00"
+        },
+        "upfront_total": "96287.62"
+      },
+      {
+        "annual_rows": [
+          {
+            "cumulative": "8442.06",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1440.00",
+            "total": "8442.06",
+            "upfront": "5574.17",
+            "year": 1
+          },
+          {
+            "cumulative": "11390.98",
+            "hosting_or_integration": "510.00",
+            "labor": "955.72",
+            "subscription": "1483.20",
+            "total": "2948.92",
+            "upfront": "0.00",
+            "year": 2
+          },
+          {
+            "cumulative": "14423.28",
+            "hosting_or_integration": "520.20",
+            "labor": "984.40",
+            "subscription": "1527.70",
+            "total": "3032.30",
+            "upfront": "0.00",
+            "year": 3
+          },
+          {
+            "cumulative": "17541.34",
+            "hosting_or_integration": "530.60",
+            "labor": "1013.93",
+            "subscription": "1573.53",
+            "total": "3118.06",
+            "upfront": "0.00",
+            "year": 4
+          },
+          {
+            "cumulative": "20747.64",
+            "hosting_or_integration": "541.22",
+            "labor": "1044.35",
+            "subscription": "1620.73",
+            "total": "3206.30",
+            "upfront": "0.00",
+            "year": 5
+          }
+        ],
+        "assumptions": [
+          "Total published plan price for the selected appointment allowance; do not add a separate base charge.",
+          "Monthly price is per month; annual price is the total for a full year.",
+          "The workload input must represent billable appointment usage, which can exceed job count for work spanning multiple dates.",
+          "Select the smallest documented allowance covering the workload; do not interpolate or extrapolate beyond published tiers.",
+          "Published user allowance is 200. Workflow suitability and actual implementation effort were not tested.",
+          "Taxes, payment-processing charges, external integrations, and unpriced add-ons are excluded.",
+          "Advertised plan features have not been pilot-tested against the business requirements.",
+          "Setup, training, migration, integration, and administration are buyer-supplied estimates, not included vendor services.",
+          "Future subscription growth is an editable assumption, not a guaranteed renewal price."
+        ],
+        "available": true,
+        "id": "zoho_fsm_professional",
+        "label": "Zoho FSM Professional",
+        "reason": null,
+        "recurring_basis": {
+          "hosting_or_integration": "500.00",
+          "labor": "927.89",
+          "subscription": "1440.00"
+        },
+        "subscription_basis": {
+          "advertised_price_period": "year",
+          "advertised_price_usd": "1440.00",
+          "annual_subscription_usd": "1440.00",
+          "billing": "annual",
+          "capacity_kind": "appointments",
+          "max_appointments": 200,
+          "plan": "FSM Professional",
+          "source_url": "https://help.zoho.com/portal/en/kb/fsm/getting-started/articles/fsm-pricing",
+          "user_limit": 200,
+          "vendor": "Zoho",
+          "verified_date": "2026-12-06"
+        },
+        "total_cost": "20747.64",
+        "upfront_breakdown": {
+          "loaded_labor": "3574.17",
+          "migration": "2000.00"
+        },
+        "upfront_total": "5574.17"
+      },
+      {
+        "annual_rows": [
+          {
+            "cumulative": "8790.06",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1788.00",
+            "total": "8790.06",
+            "upfront": "5574.17",
+            "year": 1
+          },
+          {
+            "cumulative": "12097.42",
+            "hosting_or_integration": "510.00",
+            "labor": "955.72",
+            "subscription": "1841.64",
+            "total": "3307.36",
+            "upfront": "0.00",
+            "year": 2
+          },
+          {
+            "cumulative": "15498.91",
+            "hosting_or_integration": "520.20",
+            "labor": "984.40",
+            "subscription": "1896.89",
+            "total": "3401.49",
+            "upfront": "0.00",
+            "year": 3
+          },
+          {
+            "cumulative": "18997.24",
+            "hosting_or_integration": "530.60",
+            "labor": "1013.93",
+            "subscription": "1953.80",
+            "total": "3498.33",
+            "upfront": "0.00",
+            "year": 4
+          },
+          {
+            "cumulative": "22595.22",
+            "hosting_or_integration": "541.22",
+            "labor": "1044.35",
+            "subscription": "2012.41",
+            "total": "3597.98",
+            "upfront": "0.00",
+            "year": 5
+          }
+        ],
+        "assumptions": [
+          "Standard advertised plan for five included users; introductory offers are excluded.",
+          "The annual cost is 12 times the published annual-billing equivalent of USD 149 per month. It is an annual cost basis, not an asserted payment schedule.",
+          "No appointment-based subscription tier is modeled. This does not establish unlimited capacity or feasibility at the selected workload.",
+          "Industry-specific packages and individually quoted terms may differ; the model uses the observed standard pricing.",
+          "Taxes, payment processing, hardware, additional users, and unpriced add-ons are excluded.",
+          "Vendor functionality and suitability have not been independently tested.",
+          "Advertised plan features have not been pilot-tested against the business requirements.",
+          "Setup, training, migration, integration, and administration are buyer-supplied estimates, not included vendor services.",
+          "Future subscription growth is an editable assumption, not a guaranteed renewal price."
+        ],
+        "available": true,
+        "id": "housecall_pro_essentials",
+        "label": "Housecall Pro Essentials",
+        "reason": null,
+        "recurring_basis": {
+          "hosting_or_integration": "500.00",
+          "labor": "927.89",
+          "subscription": "1788.00"
+        },
+        "subscription_basis": {
+          "advertised_price_period": "year",
+          "advertised_price_usd": "1788.00",
+          "annual_subscription_usd": "1788.00",
+          "billing": "annual",
+          "capacity_kind": "none",
+          "max_appointments": null,
+          "plan": "Essentials",
+          "source_url": "https://www.housecallpro.com/pricing/",
+          "user_limit": 5,
+          "vendor": "Housecall Pro",
+          "verified_date": "2026-12-06"
+        },
+        "total_cost": "22595.22",
+        "upfront_breakdown": {
+          "loaded_labor": "3574.17",
+          "migration": "2000.00"
+        },
+        "upfront_total": "5574.17"
+      }
+    ],
+    "rounding": "ROUND_HALF_UP to cents at upfront components, contingency, and each annual recurring category; totals sum the displayed rounded components.",
+    "scenario": {
+      "analyst_hours": "120",
+      "appointments_per_month": 200,
+      "billing": "annual",
+      "build_annual_hosting": "2000",
+      "build_annual_maintenance_hours": "120",
+      "build_annual_support_hours": "48",
+      "build_migration_upfront": "8000",
+      "build_tools_upfront": "5000",
+      "buy_annual_admin_hours": "24",
+      "buy_annual_integration_cost": "500",
+      "buy_migration_upfront": "2000",
+      "buy_setup_hours": "40",
+      "buy_training_hours": "24",
+      "contingency_pct": "10",
+      "developer_hours": "600",
+      "labor_growth_pct": "3",
+      "name": "Five-year small-team planning scenario",
+      "other_growth_pct": "2",
+      "overhead_pct": "30",
+      "subscription_growth_pct": "3",
+      "support_hours": "100",
+      "tester_hours": "180",
+      "users": 5,
+      "years": 5
+    },
+    "source_hashes": {
+      "price_provenance.json": "dc76901fea432dbd90882ef2baf855ee97a86b0e67828965f583ba0c14766a32",
+      "prices.json": "c1087f8075695240aa58b40c6feff5579a636392ca471ac4957aa5fb44f7cb7e",
+      "wage_provenance.json": "f9d492bfd24965db68bf341ff09b64b2a608f83924992b928fb1bcba778e6874",
+      "wages.csv": "3bab718b453c1c5ab7c6278befa8ccae4587926fb12735e53cdcfa4a4dd9d792"
+    },
+    "time_basis": "Full nominal-dollar years. Recurring costs begin in year 1; growth applies from year 2. Baseline employee wages retain their published reference period.",
+    "wage_basis": {
+      "analyst": {
+        "geography": "United States (national, cross-industry)",
+        "median_hourly": "50.89",
+        "occupation_code": "15-1211",
+        "reference_period": "2025-05",
+        "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+        "title": "Computer Systems Analysts"
+      },
+      "developer": {
+        "geography": "United States (national, cross-industry)",
+        "median_hourly": "65.38",
+        "occupation_code": "15-1252",
+        "reference_period": "2025-05",
+        "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+        "title": "Software Developers"
+      },
+      "support": {
+        "geography": "United States (national, cross-industry)",
+        "median_hourly": "29.74",
+        "occupation_code": "15-1232",
+        "reference_period": "2025-05",
+        "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+        "title": "Computer User Support Specialists"
+      },
+      "tester": {
+        "geography": "United States (national, cross-industry)",
+        "median_hourly": "50.14",
+        "occupation_code": "15-1253",
+        "reference_period": "2025-05",
+        "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+        "title": "Software Quality Assurance Analysts and Testers"
+      }
+    },
+    "years": 5
+  },
+  "development_effort_sensitivity": {
+    "note": "Only one-time developer hours change. Annual maintenance hours, all other inputs, and captured prices stay fixed. These are deterministic what-if scenarios, not confidence intervals or predictions.",
+    "points": [
+      {
+        "developer_hours": "300",
+        "multiplier": "0.5",
+        "options": [
+          {
+            "available": true,
+            "id": "custom",
+            "reason": null,
+            "total_cost": "142649.62"
+          },
+          {
+            "available": true,
+            "id": "zoho_fsm_professional",
+            "reason": null,
+            "total_cost": "20747.64"
+          },
+          {
+            "available": true,
+            "id": "housecall_pro_essentials",
+            "reason": null,
+            "total_cost": "22595.22"
+          }
+        ],
+        "reason": null
+      },
+      {
+        "developer_hours": "450",
+        "multiplier": "0.75",
+        "options": [
+          {
+            "available": true,
+            "id": "custom",
+            "reason": null,
+            "total_cost": "156673.63"
+          },
+          {
+            "available": true,
+            "id": "zoho_fsm_professional",
+            "reason": null,
+            "total_cost": "20747.64"
+          },
+          {
+            "available": true,
+            "id": "housecall_pro_essentials",
+            "reason": null,
+            "total_cost": "22595.22"
+          }
+        ],
+        "reason": null
+      },
+      {
+        "developer_hours": "600",
+        "multiplier": "1",
+        "options": [
+          {
+            "available": true,
+            "id": "custom",
+            "reason": null,
+            "total_cost": "170697.64"
+          },
+          {
+            "available": true,
+            "id": "zoho_fsm_professional",
+            "reason": null,
+            "total_cost": "20747.64"
+          },
+          {
+            "available": true,
+            "id": "housecall_pro_essentials",
+            "reason": null,
+            "total_cost": "22595.22"
+          }
+        ],
+        "reason": null
+      },
+      {
+        "developer_hours": "750",
+        "multiplier": "1.25",
+        "options": [
+          {
+            "available": true,
+            "id": "custom",
+            "reason": null,
+            "total_cost": "184721.65"
+          },
+          {
+            "available": true,
+            "id": "zoho_fsm_professional",
+            "reason": null,
+            "total_cost": "20747.64"
+          },
+          {
+            "available": true,
+            "id": "housecall_pro_essentials",
+            "reason": null,
+            "total_cost": "22595.22"
+          }
+        ],
+        "reason": null
+      },
+      {
+        "developer_hours": "900",
+        "multiplier": "1.5",
+        "options": [
+          {
+            "available": true,
+            "id": "custom",
+            "reason": null,
+            "total_cost": "198745.66"
+          },
+          {
+            "available": true,
+            "id": "zoho_fsm_professional",
+            "reason": null,
+            "total_cost": "20747.64"
+          },
+          {
+            "available": true,
+            "id": "housecall_pro_essentials",
+            "reason": null,
+            "total_cost": "22595.22"
+          }
+        ],
+        "reason": null
+      },
+      {
+        "developer_hours": "1200",
+        "multiplier": "2",
+        "options": [
+          {
+            "available": true,
+            "id": "custom",
+            "reason": null,
+            "total_cost": "226793.68"
+          },
+          {
+            "available": true,
+            "id": "zoho_fsm_professional",
+            "reason": null,
+            "total_cost": "20747.64"
+          },
+          {
+            "available": true,
+            "id": "housecall_pro_essentials",
+            "reason": null,
+            "total_cost": "22595.22"
+          }
+        ],
+        "reason": null
+      }
+    ],
+    "variable": "developer_hours_multiplier"
+  },
+  "independent_reference_components": {
+    "custom": {
+      "rows": [
+        {
+          "cumulative": "110342.68",
+          "hosting_or_integration": "2000.00",
+          "labor": "12055.06",
+          "subscription": "0.00",
+          "total": "110342.68",
+          "upfront": "96287.62",
+          "year": 1
+        },
+        {
+          "cumulative": "124799.39",
+          "hosting_or_integration": "2040.00",
+          "labor": "12416.71",
+          "subscription": "0.00",
+          "total": "14456.71",
+          "upfront": "0.00",
+          "year": 2
+        },
+        {
+          "cumulative": "139669.40",
+          "hosting_or_integration": "2080.80",
+          "labor": "12789.21",
+          "subscription": "0.00",
+          "total": "14870.01",
+          "upfront": "0.00",
+          "year": 3
+        },
+        {
+          "cumulative": "154964.71",
+          "hosting_or_integration": "2122.42",
+          "labor": "13172.89",
+          "subscription": "0.00",
+          "total": "15295.31",
+          "upfront": "0.00",
+          "year": 4
+        },
+        {
+          "cumulative": "170697.64",
+          "hosting_or_integration": "2164.86",
+          "labor": "13568.07",
+          "subscription": "0.00",
+          "total": "15732.93",
+          "upfront": "0.00",
+          "year": 5
+        }
+      ],
+      "total": "170697.64",
+      "upfront": "96287.62"
+    },
+    "housecall_pro_essentials": {
+      "rows": [
+        {
+          "cumulative": "8790.06",
+          "hosting_or_integration": "500.00",
+          "labor": "927.89",
+          "subscription": "1788.00",
+          "total": "8790.06",
+          "upfront": "5574.17",
+          "year": 1
+        },
+        {
+          "cumulative": "12097.42",
+          "hosting_or_integration": "510.00",
+          "labor": "955.72",
+          "subscription": "1841.64",
+          "total": "3307.36",
+          "upfront": "0.00",
+          "year": 2
+        },
+        {
+          "cumulative": "15498.91",
+          "hosting_or_integration": "520.20",
+          "labor": "984.40",
+          "subscription": "1896.89",
+          "total": "3401.49",
+          "upfront": "0.00",
+          "year": 3
+        },
+        {
+          "cumulative": "18997.24",
+          "hosting_or_integration": "530.60",
+          "labor": "1013.93",
+          "subscription": "1953.80",
+          "total": "3498.33",
+          "upfront": "0.00",
+          "year": 4
+        },
+        {
+          "cumulative": "22595.22",
+          "hosting_or_integration": "541.22",
+          "labor": "1044.35",
+          "subscription": "2012.41",
+          "total": "3597.98",
+          "upfront": "0.00",
+          "year": 5
+        }
+      ],
+      "total": "22595.22",
+      "upfront": "5574.17"
+    },
+    "zoho_fsm_professional": {
+      "rows": [
+        {
+          "cumulative": "8442.06",
+          "hosting_or_integration": "500.00",
+          "labor": "927.89",
+          "subscription": "1440.00",
+          "total": "8442.06",
+          "upfront": "5574.17",
+          "year": 1
+        },
+        {
+          "cumulative": "11390.98",
+          "hosting_or_integration": "510.00",
+          "labor": "955.72",
+          "subscription": "1483.20",
+          "total": "2948.92",
+          "upfront": "0.00",
+          "year": 2
+        },
+        {
+          "cumulative": "14423.28",
+          "hosting_or_integration": "520.20",
+          "labor": "984.40",
+          "subscription": "1527.70",
+          "total": "3032.30",
+          "upfront": "0.00",
+          "year": 3
+        },
+        {
+          "cumulative": "17541.34",
+          "hosting_or_integration": "530.60",
+          "labor": "1013.93",
+          "subscription": "1573.53",
+          "total": "3118.06",
+          "upfront": "0.00",
+          "year": 4
+        },
+        {
+          "cumulative": "20747.64",
+          "hosting_or_integration": "541.22",
+          "labor": "1044.35",
+          "subscription": "1620.73",
+          "total": "3206.30",
+          "upfront": "0.00",
+          "year": 5
+        }
+      ],
+      "total": "20747.64",
+      "upfront": "5574.17"
+    }
+  },
+  "interpretation": "All costs below are calculated estimates under editable assumptions; they are not observed project expenditure, realized savings, or verified product suitability.",
+  "limitations": [
+    "Occupation medians are reference-period employee wages, not contractor quotes or a forecast of hiring costs.",
+    "Development hours, implementation work, overhead, maintenance, support, hosting, and growth are scenario assumptions.",
+    "The same user and appointment volumes are held constant across all modeled years.",
+    "Advertised prices are dated observations; promotions, taxes, unpriced add-ons, financing, downtime, and exit fees are excluded.",
+    "Subscription capacity is checked only against documented modeled limits; it does not establish technical or operational suitability.",
+    "The model does not measure productivity, benefits, ROI, regulatory fitness, implementation probability, or future vendor pricing.",
+    "Sensitivity varies one input at a time; its range is not a probability distribution or statistical confidence interval."
+  ],
+  "model_version": "1.0",
+  "monthly_billing_scenario": {
+    "currency": "USD",
+    "exclusions": [
+      "Taxes and payment-processing charges",
+      "Revenue, savings, or ROI",
+      "Financing, discounting, and inflation adjustment",
+      "Downtime, exit, and unpriced add-on costs"
+    ],
+    "interpretation": "Modeled ownership costs under the selected assumptions, not observed project costs, realized savings, vendor quotes, or a purchase recommendation.",
+    "model_version": "1.0",
+    "options": [
+      {
+        "annual_rows": [
+          {
+            "cumulative": "110342.68",
+            "hosting_or_integration": "2000.00",
+            "labor": "12055.06",
+            "subscription": "0.00",
+            "total": "110342.68",
+            "upfront": "96287.62",
+            "year": 1
+          },
+          {
+            "cumulative": "124799.39",
+            "hosting_or_integration": "2040.00",
+            "labor": "12416.71",
+            "subscription": "0.00",
+            "total": "14456.71",
+            "upfront": "0.00",
+            "year": 2
+          },
+          {
+            "cumulative": "139669.40",
+            "hosting_or_integration": "2080.80",
+            "labor": "12789.21",
+            "subscription": "0.00",
+            "total": "14870.01",
+            "upfront": "0.00",
+            "year": 3
+          },
+          {
+            "cumulative": "154964.71",
+            "hosting_or_integration": "2122.42",
+            "labor": "13172.89",
+            "subscription": "0.00",
+            "total": "15295.31",
+            "upfront": "0.00",
+            "year": 4
+          },
+          {
+            "cumulative": "170697.64",
+            "hosting_or_integration": "2164.86",
+            "labor": "13568.07",
+            "subscription": "0.00",
+            "total": "15732.93",
+            "upfront": "0.00",
+            "year": 5
+          }
+        ],
+        "assumptions": [
+          "The entered implementation hours can deliver the required scope; feasibility is not verified.",
+          "BLS wage medians are employee wages, not contractor rates or complete employer costs; the overhead input is a separate assumption.",
+          "Contingency is applied once to rounded upfront loaded labor, tools, and migration.",
+          "Maintenance, support, and hosting begin in year 1 and continue for the full horizon."
+        ],
+        "available": true,
+        "id": "custom",
+        "label": "Custom build",
+        "reason": null,
+        "recurring_basis": {
+          "hosting_or_integration": "2000.00",
+          "labor": "12055.06",
+          "subscription": "0.00"
+        },
+        "subscription_basis": null,
+        "total_cost": "170697.64",
+        "upfront_breakdown": {
+          "contingency": "8753.42",
+          "loaded_labor": "74534.20",
+          "migration": "8000.00",
+          "tools": "5000.00"
+        },
+        "upfront_total": "96287.62"
+      },
+      {
+        "annual_rows": [
+          {
+            "cumulative": "8802.06",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1800.00",
+            "total": "8802.06",
+            "upfront": "5574.17",
+            "year": 1
+          },
+          {
+            "cumulative": "12121.78",
+            "hosting_or_integration": "510.00",
+            "labor": "955.72",
+            "subscription": "1854.00",
+            "total": "3319.72",
+            "upfront": "0.00",
+            "year": 2
+          },
+          {
+            "cumulative": "15536.00",
+            "hosting_or_integration": "520.20",
+            "labor": "984.40",
+            "subscription": "1909.62",
+            "total": "3414.22",
+            "upfront": "0.00",
+            "year": 3
+          },
+          {
+            "cumulative": "19047.44",
+            "hosting_or_integration": "530.60",
+            "labor": "1013.93",
+            "subscription": "1966.91",
+            "total": "3511.44",
+            "upfront": "0.00",
+            "year": 4
+          },
+          {
+            "cumulative": "22658.93",
+            "hosting_or_integration": "541.22",
+            "labor": "1044.35",
+            "subscription": "2025.92",
+            "total": "3611.49",
+            "upfront": "0.00",
+            "year": 5
+          }
+        ],
+        "assumptions": [
+          "Total published plan price for the selected appointment allowance; do not add a separate base charge.",
+          "Monthly price is per month; annual price is the total for a full year.",
+          "The workload input must represent billable appointment usage, which can exceed job count for work spanning multiple dates.",
+          "Select the smallest documented allowance covering the workload; do not interpolate or extrapolate beyond published tiers.",
+          "Published user allowance is 200. Workflow suitability and actual implementation effort were not tested.",
+          "Taxes, payment-processing charges, external integrations, and unpriced add-ons are excluded.",
+          "Advertised plan features have not been pilot-tested against the business requirements.",
+          "Setup, training, migration, integration, and administration are buyer-supplied estimates, not included vendor services.",
+          "Future subscription growth is an editable assumption, not a guaranteed renewal price."
+        ],
+        "available": true,
+        "id": "zoho_fsm_professional",
+        "label": "Zoho FSM Professional",
+        "reason": null,
+        "recurring_basis": {
+          "hosting_or_integration": "500.00",
+          "labor": "927.89",
+          "subscription": "1800.00"
+        },
+        "subscription_basis": {
+          "advertised_price_period": "month",
+          "advertised_price_usd": "150.00",
+          "annual_subscription_usd": "1800.00",
+          "billing": "monthly",
+          "capacity_kind": "appointments",
+          "max_appointments": 200,
+          "plan": "FSM Professional",
+          "source_url": "https://help.zoho.com/portal/en/kb/fsm/getting-started/articles/fsm-pricing",
+          "user_limit": 200,
+          "vendor": "Zoho",
+          "verified_date": "2026-12-06"
+        },
+        "total_cost": "22658.93",
+        "upfront_breakdown": {
+          "loaded_labor": "3574.17",
+          "migration": "2000.00"
+        },
+        "upfront_total": "5574.17"
+      },
+      {
+        "annual_rows": [
+          {
+            "cumulative": "9270.06",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "2268.00",
+            "total": "9270.06",
+            "upfront": "5574.17",
+            "year": 1
+          },
+          {
+            "cumulative": "13071.82",
+            "hosting_or_integration": "510.00",
+            "labor": "955.72",
+            "subscription": "2336.04",
+            "total": "3801.76",
+            "upfront": "0.00",
+            "year": 2
+          },
+          {
+            "cumulative": "16982.54",
+            "hosting_or_integration": "520.20",
+            "labor": "984.40",
+            "subscription": "2406.12",
+            "total": "3910.72",
+            "upfront": "0.00",
+            "year": 3
+          },
+          {
+            "cumulative": "21005.37",
+            "hosting_or_integration": "530.60",
+            "labor": "1013.93",
+            "subscription": "2478.30",
+            "total": "4022.83",
+            "upfront": "0.00",
+            "year": 4
+          },
+          {
+            "cumulative": "25143.59",
+            "hosting_or_integration": "541.22",
+            "labor": "1044.35",
+            "subscription": "2552.65",
+            "total": "4138.22",
+            "upfront": "0.00",
+            "year": 5
+          }
+        ],
+        "assumptions": [
+          "Standard advertised plan for five included users; introductory offers are excluded.",
+          "The annual cost is 12 times the published annual-billing equivalent of USD 149 per month. It is an annual cost basis, not an asserted payment schedule.",
+          "No appointment-based subscription tier is modeled. This does not establish unlimited capacity or feasibility at the selected workload.",
+          "Industry-specific packages and individually quoted terms may differ; the model uses the observed standard pricing.",
+          "Taxes, payment processing, hardware, additional users, and unpriced add-ons are excluded.",
+          "Vendor functionality and suitability have not been independently tested.",
+          "Advertised plan features have not been pilot-tested against the business requirements.",
+          "Setup, training, migration, integration, and administration are buyer-supplied estimates, not included vendor services.",
+          "Future subscription growth is an editable assumption, not a guaranteed renewal price."
+        ],
+        "available": true,
+        "id": "housecall_pro_essentials",
+        "label": "Housecall Pro Essentials",
+        "reason": null,
+        "recurring_basis": {
+          "hosting_or_integration": "500.00",
+          "labor": "927.89",
+          "subscription": "2268.00"
+        },
+        "subscription_basis": {
+          "advertised_price_period": "month",
+          "advertised_price_usd": "189.00",
+          "annual_subscription_usd": "2268.00",
+          "billing": "monthly",
+          "capacity_kind": "none",
+          "max_appointments": null,
+          "plan": "Essentials",
+          "source_url": "https://www.housecallpro.com/pricing/",
+          "user_limit": 5,
+          "vendor": "Housecall Pro",
+          "verified_date": "2026-12-06"
+        },
+        "total_cost": "25143.59",
+        "upfront_breakdown": {
+          "loaded_labor": "3574.17",
+          "migration": "2000.00"
+        },
+        "upfront_total": "5574.17"
+      }
+    ],
+    "rounding": "ROUND_HALF_UP to cents at upfront components, contingency, and each annual recurring category; totals sum the displayed rounded components.",
+    "scenario": {
+      "analyst_hours": "120",
+      "appointments_per_month": 200,
+      "billing": "monthly",
+      "build_annual_hosting": "2000",
+      "build_annual_maintenance_hours": "120",
+      "build_annual_support_hours": "48",
+      "build_migration_upfront": "8000",
+      "build_tools_upfront": "5000",
+      "buy_annual_admin_hours": "24",
+      "buy_annual_integration_cost": "500",
+      "buy_migration_upfront": "2000",
+      "buy_setup_hours": "40",
+      "buy_training_hours": "24",
+      "contingency_pct": "10",
+      "developer_hours": "600",
+      "labor_growth_pct": "3",
+      "name": "Five-year small-team planning scenario",
+      "other_growth_pct": "2",
+      "overhead_pct": "30",
+      "subscription_growth_pct": "3",
+      "support_hours": "100",
+      "tester_hours": "180",
+      "users": 5,
+      "years": 5
+    },
+    "source_hashes": {
+      "price_provenance.json": "dc76901fea432dbd90882ef2baf855ee97a86b0e67828965f583ba0c14766a32",
+      "prices.json": "c1087f8075695240aa58b40c6feff5579a636392ca471ac4957aa5fb44f7cb7e",
+      "wage_provenance.json": "f9d492bfd24965db68bf341ff09b64b2a608f83924992b928fb1bcba778e6874",
+      "wages.csv": "3bab718b453c1c5ab7c6278befa8ccae4587926fb12735e53cdcfa4a4dd9d792"
+    },
+    "time_basis": "Full nominal-dollar years. Recurring costs begin in year 1; growth applies from year 2. Baseline employee wages retain their published reference period.",
+    "wage_basis": {
+      "analyst": {
+        "geography": "United States (national, cross-industry)",
+        "median_hourly": "50.89",
+        "occupation_code": "15-1211",
+        "reference_period": "2025-05",
+        "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+        "title": "Computer Systems Analysts"
+      },
+      "developer": {
+        "geography": "United States (national, cross-industry)",
+        "median_hourly": "65.38",
+        "occupation_code": "15-1252",
+        "reference_period": "2025-05",
+        "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+        "title": "Software Developers"
+      },
+      "support": {
+        "geography": "United States (national, cross-industry)",
+        "median_hourly": "29.74",
+        "occupation_code": "15-1232",
+        "reference_period": "2025-05",
+        "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+        "title": "Computer User Support Specialists"
+      },
+      "tester": {
+        "geography": "United States (national, cross-industry)",
+        "median_hourly": "50.14",
+        "occupation_code": "15-1253",
+        "reference_period": "2025-05",
+        "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+        "title": "Software Quality Assurance Analysts and Testers"
+      }
+    },
+    "years": 5
+  },
+  "observed_inputs": {
+    "official_wage_source_verification": {
+      "published_median_rows": 772,
+      "record_count": 830,
+      "role_medians": {
+        "analyst": {
+          "median_hourly": "50.89",
+          "occupation_code": "15-1211",
+          "occupation_title": "Computer Systems Analysts"
+        },
+        "developer": {
+          "median_hourly": "65.38",
+          "occupation_code": "15-1252",
+          "occupation_title": "Software Developers"
+        },
+        "support": {
+          "median_hourly": "29.74",
+          "occupation_code": "15-1232",
+          "occupation_title": "Computer User Support Specialists"
+        },
+        "tester": {
+          "median_hourly": "50.14",
+          "occupation_code": "15-1253",
+          "occupation_title": "Software Quality Assurance Analysts and Testers"
+        }
+      },
+      "source_rows": 1401,
+      "source_sha256": "b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af",
+      "status": "passed",
+      "unavailable_median_rows": 58,
+      "wages_sha256": "3bab718b453c1c5ab7c6278befa8ccae4587926fb12735e53cdcfa4a4dd9d792"
+    },
+    "price_tiers": 30,
+    "source_hashes": {
+      "data/price_provenance.json": "dc76901fea432dbd90882ef2baf855ee97a86b0e67828965f583ba0c14766a32",
+      "data/prices.json": "c1087f8075695240aa58b40c6feff5579a636392ca471ac4957aa5fb44f7cb7e",
+      "data/wage_provenance.json": "f9d492bfd24965db68bf341ff09b64b2a608f83924992b928fb1bcba778e6874",
+      "data/wages.csv": "3bab718b453c1c5ab7c6278befa8ccae4587926fb12735e53cdcfa4a4dd9d792"
+    },
+    "subscription_plans": 2,
+    "wage_observations": 830,
+    "wages_with_published_hourly_median": 772,
+    "wages_without_published_hourly_median": 58
+  },
+  "report_version": 1,
+  "verification": {
+    "checks": [
+      {
+        "name": "Bundled wage CSV reconstructs exactly from the retained official source workbook",
+        "passed": true
+      },
+      {
+        "name": "Loaded benchmark count matches the captured wage CSV",
+        "observed": 830,
+        "passed": true
+      },
+      {
+        "name": "Captured occupation codes are unique",
+        "passed": true
+      },
+      {
+        "name": "Every modeled role uses its captured occupation and hourly median",
+        "passed": true
+      },
+      {
+        "name": "Loaded plans preserve captured metadata, capacity, and numeric price observations",
+        "passed": true
+      },
+      {
+        "name": "custom: upfront cost matches independent component arithmetic",
+        "passed": true
+      },
+      {
+        "name": "custom: every annual component and cumulative total reconciles",
+        "passed": true
+      },
+      {
+        "name": "custom: implementation appears once and recurring costs begin in year one",
+        "passed": true
+      },
+      {
+        "name": "zoho_fsm_professional: availability follows documented users and pricing capacity",
+        "passed": true
+      },
+      {
+        "name": "zoho_fsm_professional: upfront cost matches independent component arithmetic",
+        "passed": true
+      },
+      {
+        "name": "zoho_fsm_professional: every annual component and cumulative total reconciles",
+        "passed": true
+      },
+      {
+        "name": "zoho_fsm_professional: implementation appears once and recurring costs begin in year one",
+        "passed": true
+      },
+      {
+        "name": "housecall_pro_essentials: availability follows documented users and pricing capacity",
+        "passed": true
+      },
+      {
+        "name": "housecall_pro_essentials: upfront cost matches independent component arithmetic",
+        "passed": true
+      },
+      {
+        "name": "housecall_pro_essentials: every annual component and cumulative total reconciles",
+        "passed": true
+      },
+      {
+        "name": "housecall_pro_essentials: implementation appears once and recurring costs begin in year one",
+        "passed": true
+      },
+      {
+        "name": "Zero-growth totals equal upfront plus horizon times first-year recurring cost",
+        "passed": true
+      },
+      {
+        "name": "Zero growth produces identical recurring components in every year",
+        "passed": true
+      },
+      {
+        "name": "Sensitivity at a multiplier of one reproduces the baseline",
+        "passed": true
+      },
+      {
+        "name": "Changing one-time development effort leaves subscription alternatives unchanged",
+        "passed": true
+      },
+      {
+        "name": "Default build cost increases with the stated development-effort sweep",
+        "passed": true
+      },
+      {
+        "name": "Changing subscription billing leaves the custom-build alternative unchanged",
+        "passed": true
+      },
+      {
+        "name": "zoho_fsm_professional: monthly subscription uses twelve payments per modeled year",
+        "passed": true
+      },
+      {
+        "name": "housecall_pro_essentials: monthly subscription uses twelve payments per modeled year",
+        "passed": true
+      }
+    ],
+    "failed": 0,
+    "passed": 24
+  },
+  "zero_growth_scenario": {
+    "currency": "USD",
+    "exclusions": [
+      "Taxes and payment-processing charges",
+      "Revenue, savings, or ROI",
+      "Financing, discounting, and inflation adjustment",
+      "Downtime, exit, and unpriced add-on costs"
+    ],
+    "interpretation": "Modeled ownership costs under the selected assumptions, not observed project costs, realized savings, vendor quotes, or a purchase recommendation.",
+    "model_version": "1.0",
+    "options": [
+      {
+        "annual_rows": [
+          {
+            "cumulative": "110342.68",
+            "hosting_or_integration": "2000.00",
+            "labor": "12055.06",
+            "subscription": "0.00",
+            "total": "110342.68",
+            "upfront": "96287.62",
+            "year": 1
+          },
+          {
+            "cumulative": "124397.74",
+            "hosting_or_integration": "2000.00",
+            "labor": "12055.06",
+            "subscription": "0.00",
+            "total": "14055.06",
+            "upfront": "0.00",
+            "year": 2
+          },
+          {
+            "cumulative": "138452.80",
+            "hosting_or_integration": "2000.00",
+            "labor": "12055.06",
+            "subscription": "0.00",
+            "total": "14055.06",
+            "upfront": "0.00",
+            "year": 3
+          },
+          {
+            "cumulative": "152507.86",
+            "hosting_or_integration": "2000.00",
+            "labor": "12055.06",
+            "subscription": "0.00",
+            "total": "14055.06",
+            "upfront": "0.00",
+            "year": 4
+          },
+          {
+            "cumulative": "166562.92",
+            "hosting_or_integration": "2000.00",
+            "labor": "12055.06",
+            "subscription": "0.00",
+            "total": "14055.06",
+            "upfront": "0.00",
+            "year": 5
+          }
+        ],
+        "assumptions": [
+          "The entered implementation hours can deliver the required scope; feasibility is not verified.",
+          "BLS wage medians are employee wages, not contractor rates or complete employer costs; the overhead input is a separate assumption.",
+          "Contingency is applied once to rounded upfront loaded labor, tools, and migration.",
+          "Maintenance, support, and hosting begin in year 1 and continue for the full horizon."
+        ],
+        "available": true,
+        "id": "custom",
+        "label": "Custom build",
+        "reason": null,
+        "recurring_basis": {
+          "hosting_or_integration": "2000.00",
+          "labor": "12055.06",
+          "subscription": "0.00"
+        },
+        "subscription_basis": null,
+        "total_cost": "166562.92",
+        "upfront_breakdown": {
+          "contingency": "8753.42",
+          "loaded_labor": "74534.20",
+          "migration": "8000.00",
+          "tools": "5000.00"
+        },
+        "upfront_total": "96287.62"
+      },
+      {
+        "annual_rows": [
+          {
+            "cumulative": "8442.06",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1440.00",
+            "total": "8442.06",
+            "upfront": "5574.17",
+            "year": 1
+          },
+          {
+            "cumulative": "11309.95",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1440.00",
+            "total": "2867.89",
+            "upfront": "0.00",
+            "year": 2
+          },
+          {
+            "cumulative": "14177.84",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1440.00",
+            "total": "2867.89",
+            "upfront": "0.00",
+            "year": 3
+          },
+          {
+            "cumulative": "17045.73",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1440.00",
+            "total": "2867.89",
+            "upfront": "0.00",
+            "year": 4
+          },
+          {
+            "cumulative": "19913.62",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1440.00",
+            "total": "2867.89",
+            "upfront": "0.00",
+            "year": 5
+          }
+        ],
+        "assumptions": [
+          "Total published plan price for the selected appointment allowance; do not add a separate base charge.",
+          "Monthly price is per month; annual price is the total for a full year.",
+          "The workload input must represent billable appointment usage, which can exceed job count for work spanning multiple dates.",
+          "Select the smallest documented allowance covering the workload; do not interpolate or extrapolate beyond published tiers.",
+          "Published user allowance is 200. Workflow suitability and actual implementation effort were not tested.",
+          "Taxes, payment-processing charges, external integrations, and unpriced add-ons are excluded.",
+          "Advertised plan features have not been pilot-tested against the business requirements.",
+          "Setup, training, migration, integration, and administration are buyer-supplied estimates, not included vendor services.",
+          "Future subscription growth is an editable assumption, not a guaranteed renewal price."
+        ],
+        "available": true,
+        "id": "zoho_fsm_professional",
+        "label": "Zoho FSM Professional",
+        "reason": null,
+        "recurring_basis": {
+          "hosting_or_integration": "500.00",
+          "labor": "927.89",
+          "subscription": "1440.00"
+        },
+        "subscription_basis": {
+          "advertised_price_period": "year",
+          "advertised_price_usd": "1440.00",
+          "annual_subscription_usd": "1440.00",
+          "billing": "annual",
+          "capacity_kind": "appointments",
+          "max_appointments": 200,
+          "plan": "FSM Professional",
+          "source_url": "https://help.zoho.com/portal/en/kb/fsm/getting-started/articles/fsm-pricing",
+          "user_limit": 200,
+          "vendor": "Zoho",
+          "verified_date": "2026-12-06"
+        },
+        "total_cost": "19913.62",
+        "upfront_breakdown": {
+          "loaded_labor": "3574.17",
+          "migration": "2000.00"
+        },
+        "upfront_total": "5574.17"
+      },
+      {
+        "annual_rows": [
+          {
+            "cumulative": "8790.06",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1788.00",
+            "total": "8790.06",
+            "upfront": "5574.17",
+            "year": 1
+          },
+          {
+            "cumulative": "12005.95",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1788.00",
+            "total": "3215.89",
+            "upfront": "0.00",
+            "year": 2
+          },
+          {
+            "cumulative": "15221.84",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1788.00",
+            "total": "3215.89",
+            "upfront": "0.00",
+            "year": 3
+          },
+          {
+            "cumulative": "18437.73",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1788.00",
+            "total": "3215.89",
+            "upfront": "0.00",
+            "year": 4
+          },
+          {
+            "cumulative": "21653.62",
+            "hosting_or_integration": "500.00",
+            "labor": "927.89",
+            "subscription": "1788.00",
+            "total": "3215.89",
+            "upfront": "0.00",
+            "year": 5
+          }
+        ],
+        "assumptions": [
+          "Standard advertised plan for five included users; introductory offers are excluded.",
+          "The annual cost is 12 times the published annual-billing equivalent of USD 149 per month. It is an annual cost basis, not an asserted payment schedule.",
+          "No appointment-based subscription tier is modeled. This does not establish unlimited capacity or feasibility at the selected workload.",
+          "Industry-specific packages and individually quoted terms may differ; the model uses the observed standard pricing.",
+          "Taxes, payment processing, hardware, additional users, and unpriced add-ons are excluded.",
+          "Vendor functionality and suitability have not been independently tested.",
+          "Advertised plan features have not been pilot-tested against the business requirements.",
+          "Setup, training, migration, integration, and administration are buyer-supplied estimates, not included vendor services.",
+          "Future subscription growth is an editable assumption, not a guaranteed renewal price."
+        ],
+        "available": true,
+        "id": "housecall_pro_essentials",
+        "label": "Housecall Pro Essentials",
+        "reason": null,
+        "recurring_basis": {
+          "hosting_or_integration": "500.00",
+          "labor": "927.89",
+          "subscription": "1788.00"
+        },
+        "subscription_basis": {
+          "advertised_price_period": "year",
+          "advertised_price_usd": "1788.00",
+          "annual_subscription_usd": "1788.00",
+          "billing": "annual",
+          "capacity_kind": "none",
+          "max_appointments": null,
+          "plan": "Essentials",
+          "source_url": "https://www.housecallpro.com/pricing/",
+          "user_limit": 5,
+          "vendor": "Housecall Pro",
+          "verified_date": "2026-12-06"
+        },
+        "total_cost": "21653.62",
+        "upfront_breakdown": {
+          "loaded_labor": "3574.17",
+          "migration": "2000.00"
+        },
+        "upfront_total": "5574.17"
+      }
+    ],
+    "rounding": "ROUND_HALF_UP to cents at upfront components, contingency, and each annual recurring category; totals sum the displayed rounded components.",
+    "scenario": {
+      "analyst_hours": "120",
+      "appointments_per_month": 200,
+      "billing": "annual",
+      "build_annual_hosting": "2000",
+      "build_annual_maintenance_hours": "120",
+      "build_annual_support_hours": "48",
+      "build_migration_upfront": "8000",
+      "build_tools_upfront": "5000",
+      "buy_annual_admin_hours": "24",
+      "buy_annual_integration_cost": "500",
+      "buy_migration_upfront": "2000",
+      "buy_setup_hours": "40",
+      "buy_training_hours": "24",
+      "contingency_pct": "10",
+      "developer_hours": "600",
+      "labor_growth_pct": "0",
+      "name": "Five-year small-team planning scenario",
+      "other_growth_pct": "0",
+      "overhead_pct": "30",
+      "subscription_growth_pct": "0",
+      "support_hours": "100",
+      "tester_hours": "180",
+      "users": 5,
+      "years": 5
+    },
+    "source_hashes": {
+      "price_provenance.json": "dc76901fea432dbd90882ef2baf855ee97a86b0e67828965f583ba0c14766a32",
+      "prices.json": "c1087f8075695240aa58b40c6feff5579a636392ca471ac4957aa5fb44f7cb7e",
+      "wage_provenance.json": "f9d492bfd24965db68bf341ff09b64b2a608f83924992b928fb1bcba778e6874",
+      "wages.csv": "3bab718b453c1c5ab7c6278befa8ccae4587926fb12735e53cdcfa4a4dd9d792"
+    },
+    "time_basis": "Full nominal-dollar years. Recurring costs begin in year 1; growth applies from year 2. Baseline employee wages retain their published reference period.",
+    "wage_basis": {
+      "analyst": {
+        "geography": "United States (national, cross-industry)",
+        "median_hourly": "50.89",
+        "occupation_code": "15-1211",
+        "reference_period": "2025-05",
+        "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+        "title": "Computer Systems Analysts"
+      },
+      "developer": {
+        "geography": "United States (national, cross-industry)",
+        "median_hourly": "65.38",
+        "occupation_code": "15-1252",
+        "reference_period": "2025-05",
+        "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+        "title": "Software Developers"
+      },
+      "support": {
+        "geography": "United States (national, cross-industry)",
+        "median_hourly": "29.74",
+        "occupation_code": "15-1232",
+        "reference_period": "2025-05",
+        "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+        "title": "Computer User Support Specialists"
+      },
+      "tester": {
+        "geography": "United States (national, cross-industry)",
+        "median_hourly": "50.14",
+        "occupation_code": "15-1253",
+        "reference_period": "2025-05",
+        "source_url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+        "title": "Software Quality Assurance Analysts and Testers"
+      }
+    },
+    "years": 5
+  }
+}
